@@ -1,0 +1,17 @@
+.project-oembed{
+    @extend .pb-40px;
+    @extend .pb-md-60px;
+    @extend .d-flex;
+    @extend .justify-content-center; 
+    .columns {
+        @extend .col-10;
+        @extend .col-lg-8;
+        @extend .col-xl-6;
+        figure {
+            @extend .w-100;
+        }
+        .twitter-tweet {
+            margin: 10px auto;
+        }
+    }
+}

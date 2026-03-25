@@ -1,0 +1,21 @@
+figcaption,caption {
+    > p {
+        color: $black !important;
+        @extend .pt-30px;
+        @extend .heading;
+        font-size: 14px !important;
+        @extend .-unset;
+        @extend .d-block;
+        margin: 0 auto !important;
+        @extend .fw-300;
+        text-align: center;
+    
+        &.-center {
+            @extend .justify-content-center;
+        }
+    
+        a {
+            color: $color-orange !important;
+        }
+    }
+}

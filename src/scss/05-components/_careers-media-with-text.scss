@@ -1,0 +1,96 @@
+.careers-media-with-text {
+    overflow: hidden;
+    @extend .d-flex;
+    @extend .flex-wrap;
+    @extend .justify-content-around;
+    @extend .align-items-center;
+    @extend .container-xl;
+
+    @extend .pb-80px;
+
+    @media screen and (max-width: $bp-lg) {
+        & {
+            margin-top: 0 !important;
+        }
+    }
+
+    &.-reverse {
+        // @extend .flex-sm-row-reverse;
+        @extend .flex-row-reverse;
+
+        .text-block {
+            @extend .pl-md-0px;
+            @extend .pr-md-50px;
+        }
+    }
+
+    &.-start {
+        @extend .align-items-start;
+    }
+
+    &.-middle {
+        @extend .align-items-center;
+    }
+
+    &.-end {
+        @extend .align-items-end;
+    }
+
+    .media {
+        min-height: auto;
+        @extend .img-fluid;
+        max-width: 100%;
+        @extend .col-12;
+        @extend .col-md-6;
+        @extend .pb-30px;
+        @extend .pb-md-0px;
+
+        @media screen and (min-width: $bp-md) {
+            &.-large {
+                max-width: 550px;
+            }
+
+            &.-med {
+                max-width: 400px;
+            }
+
+            &.-small {
+                max-width: 250px;
+            }
+        }
+
+        >img,
+        video {
+            @extend .img-fluid;
+            @extend .d-block;
+        }
+    }
+
+    .text-block {
+        @extend .pl-md-50px;
+        @extend .pr-md-0px;
+        @extend .col-12;
+        @extend .col-md-6;
+
+        // @extend .align-self-center;
+        .description {
+            @extend .pb-30px;
+        }
+
+        .benefits {
+            font-size: 13px;
+            @extend .fw-bold;
+        }
+
+        .-heading-small {
+            @extend .pb-20px;
+            font-weight: 600;
+            font-family: "Landour", sans-serif;
+        }
+
+
+        a {
+            @extend .text-decoration-none;
+        }
+    }
+}

@@ -1,0 +1,94 @@
+.project-multi-column {
+  @extend .page-gutter;
+  // min-height: 100vh;
+
+  &.-no-padding {
+    @extend .pb-0;
+    @extend .px-0;
+    >.gallery {
+      gap: 0;
+    }
+  }
+
+  >.gallery {
+    // max-width: $bp-xl;
+    margin: 0 auto;
+    display: grid;
+    gap: 2rem;
+    align-items: center;
+    max-width: 1300px;
+    &.-four-col {
+      grid-template-columns: repeat(2, 1fr);
+      gap: 1rem;
+      @media (min-width: $bp-md) {
+        grid-template-columns: repeat(4, 1fr);
+      }
+    }
+
+    &.-full-width {
+      max-width: 100%;
+      img {
+        @extend .w-100;
+      }
+    }
+    &.-five-col {
+      grid-template-columns: repeat(2, 1fr);
+      gap: 1rem;
+    }
+
+    @media (min-width: $bp-md) {
+      &.-two-col {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      &.-three-col {
+        grid-template-columns: repeat(3, 1fr);
+      }
+      // &.-four-col {
+      //   grid-template-columns: repeat(4, 1fr);
+      // }
+      &.-five-col {
+        grid-template-columns: repeat(5, 1fr);
+      }
+    }
+    .iphone-wrapper {
+      position: relative;
+      max-width: 400px;
+      margin: 0 auto;
+      height: auto;
+      > img {
+        z-index: 1;
+        position: relative;
+      }
+      .item {
+        position: absolute; 
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -50%); 
+        @extend .w-100;
+        &.-illustration {
+          padding-left: 7%;
+          padding-right: 7%;
+          padding-top: 4%;
+        }
+        &.-realistic {
+          padding-left: 5.5%;
+          padding-right: 5.5%;
+        }
+        .iphone.video {
+          height: auto;
+        } 
+      }
+    }
+  }
+
+
+.item {
+  img, video {
+    @extend .img-fluid;
+    display: flex;
+    // max-height: 80vh!important;
+    margin: 0 auto;
+  }
+}
+}

@@ -1,0 +1,72 @@
+.absolute-center {
+  position: absolute;
+  margin-left: auto;
+  margin-right: auto;
+  left: 5%;
+  right: 5%;
+  top: 50%;
+  transform: translateY(-50%);
+}
+
+.absolute-center-top {
+  position: absolute;
+  margin-left: auto;
+  margin-right: auto;
+  left: 0;
+  right: 0;
+  top: 25%;
+  transform: translateY(-50%);
+}
+
+.absolute-top-center {
+  position: absolute;
+  top: 0;
+  right: 0;
+  bottom: auto;
+  left: 0;
+}
+
+.position-md-absolute {
+  @media (min-width: $bp-md) {
+    position: absolute !important;
+  }
+}
+
+.position-lg-absolute {
+  @media (min-width: $bp-lg) {
+    position: absolute !important;
+  }
+}
+
+.position-lg-relative {
+  @media (min-width: $bp-lg) {
+    position: relative !important;
+  }
+}
+
+.top {
+  top: 0;
+}
+
+.right {
+  right: 0;
+}
+
+.bottom {
+  bottom: 0;
+}
+
+.left {
+  left: 0;
+}
+
+.v-center {
+  top: 50%;
+  transform: translateY(-50%);
+}
+
+.h-center {
+  margin: 0 auto;
+  right: 0;
+  left: 0;
+}

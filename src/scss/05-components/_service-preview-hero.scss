@@ -1,0 +1,14 @@
+.service-preview-hero {
+    .content {
+        @extend .text-center;
+        @extend .pt-120px;
+        @extend .pb-60px;
+        @extend .py-sm-80px;
+        @extend .py-xl-100px;
+        @extend .container-med;
+        margin: 0 auto;
+    }
+    .lottie-animation {
+        width: 150px;
+    }
+}

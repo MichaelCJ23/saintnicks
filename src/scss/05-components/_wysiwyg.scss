@@ -1,0 +1,99 @@
+.promo-wysiwyg {
+    @extend .fullpage-center-align;
+    @extend .d-flex;
+    @extend .flex-column;
+    @extend .justify-content-center;
+    @extend .align-items-center;
+    text-align: center;
+
+    @extend .pt-120px;
+    @extend .pb-60px;
+
+    @extend .py-sm-80px;
+
+    @extend .py-xl-100px;
+
+    &.-eighty-five {
+        min-height: 85vh;
+    }
+
+    &.-fit-content {
+        min-height: fit-content;
+    }
+
+    h1{
+      @extend .m-0;
+      @extend .pb-40px;
+    }
+
+    h2{
+      @extend .m-0;
+      @extend .pb-30px;
+    }
+
+    h3{
+      @extend .m-0;
+      @extend .pb-30px;
+    }
+
+      p {
+        @extend .pb-30px;
+        @extend .m-0;
+      }
+    
+      hr {
+        @extend .p-0;
+        margin-top: 1.875rem;
+        margin-bottom: 1.875rem;
+        border: bottom solid;
+      }
+
+      .cky-table-wrapper{
+        @extend .pb-30px;
+        @extend .m-0;
+      }
+    
+      ul,
+      ol {
+        @extend .pb-30px;
+        padding: 0;
+        list-style-type: none;
+    
+        li {
+          @extend .text;
+          position: relative;
+          @extend .pl-30px;
+          @extend .m-0;
+          @extend .pb-15px;
+    
+          &:before {
+            position: absolute;
+            top: 0;
+            left: 0;
+          }
+        }
+      }
+    
+      ul {
+        li {
+          &:before {
+            content: "\2022";
+          }
+        }
+      }
+    
+      ol {
+        li {
+          counter-increment: item;
+    
+          &:before {
+            content: counter(item);
+          }
+        }
+      }
+
+    strong {
+        font-weight: 600;
+    }
+
+}

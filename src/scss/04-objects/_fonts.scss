@@ -1,0 +1,351 @@
+::selection {
+  background: $color-orange;
+  color: #ffffff !important;
+}
+
+body {
+  font-family: $paragrapFont !important;
+}
+
+h1,
+h2,
+h3,
+h4,
+h4,
+h5,
+h6 {
+  font-family: $headingFont;
+  @extend .fw-600;
+  font-style: normal;
+  @extend .text-color;
+  line-height: 1.2;
+  @extend .m-0;
+  @extend .pb-30px;
+  color: inherit;
+}
+
+.heading {
+  line-height: 1.2;
+  font-family: $headingFont;
+  font-weight: 600;
+  text-transform: uppercase;
+  @extend .m-0;
+  
+  &.-heading-xsmall {
+    font-size: 12px;
+    line-height: 1;
+    // font-weight: 400;
+  }
+  &.-heading-small {
+    font-size: 14px;
+    line-height: 1;
+    // font-weight: 400;
+  }
+  &.-heading-medium {
+    font-size: 16px;
+    @media (min-width: $bp-sm){
+      font-size: 18px;
+    }
+  }
+  &.-heading-large {
+    font-size: 20px;
+    @media (min-width: $bp-sm){
+      font-size: 24px;
+    }
+  }
+  &.-heading-xlarge {
+    font-size: 26px;
+    @media (min-width: $bp-sm){
+      font-size: 32px;
+    }
+  }
+  &.-heading-xxlarge {
+    line-height: 1;
+    font-size: 40px;
+    @media (min-width: $bp-sm){
+      font-size: 48px;
+    }
+  }
+  &.-heading-xxxlarge {
+    font-size: 48px;
+    line-height: 1;
+    @media (min-width: $bp-sm){
+      font-size: 60px;
+    }
+  }
+  &.-heading-huge {
+    font-size: 50px;
+    font-size: clamp(60px, 5vw, 90px);
+    line-height: 0.9;
+  }
+  &.-unset{
+    text-transform: unset !important;
+  }
+  &.-cooper {
+    font-family: $paragrapFont;
+  }
+}
+
+
+.LandourText {
+  line-height: 1.2;
+  // font-family: $headingFont;
+  text-transform: uppercase;
+  @extend .m-0;
+  
+  &.-LandourText-xsmall {
+    font-size: 12px;
+    line-height: 1;
+  }
+  &.-LandourText-small {
+    font-size: 14px;
+    line-height: 1;
+  }
+  &.-LandourText-medium {
+    font-size: 16px;
+    @media (min-width: $bp-sm){
+      font-size: 18px;
+    }
+  }
+  &.-LandourText-large {
+    font-size: 20px;
+    @media (min-width: $bp-sm){
+      font-size: 24px;
+    }
+  }
+  &.-LandourText-xlarge {
+    font-size: 26px;
+    @media (min-width: $bp-sm){
+      font-size: 32px;
+    }
+  }
+  &.-LandourText-xxlarge {
+    font-size: 40px;
+    @media (min-width: $bp-sm){
+      font-size: 48px;
+    }
+  }
+  &.-unset{
+    text-transform: unset !important;
+  }
+}
+
+
+figcaption{
+  font-size: 18px;
+  line-height: 1.4;
+  font-family: $headingFont;
+  @extend .fw-400;
+  @extend .m-0;
+  @extend .pt-10px;
+}
+
+.text, p{
+  font-family: $paragrapFont;
+  font-weight: normal;
+  font-size: 16px;
+  line-height: 1.6;
+  @extend .m-0;
+  @extend .text-color;
+  @media (min-width: $bp-md) {
+    font-size: 17px;
+  }
+  @media (min-width: $bp-lg) {
+    font-size: 18px;
+  }
+  b,
+  strong, &.fw-bold {
+    font-family: $paragrapFontBold;
+    font-weight: 400!important;
+    font-style: normal;
+  }
+  &.-text-xsmall,&.-text-xsmall p {
+    font-size: 12px;
+    @media (min-width: $bp-md) {
+      font-size: 12x;
+    }
+    @media (min-width: $bp-lg) {
+      font-size: 12px;
+    }
+  }
+  &.-text-small,&.-text-small p {
+    font-size: 16px;
+    @media (min-width: $bp-md) {
+      font-size: 16px;
+    }
+    @media (min-width: $bp-lg) {
+      font-size: 16px;
+    }
+  }
+  
+  &.-text-medium,&.-text-medium p {
+    font-size: 18px;
+    @media (min-width: $bp-md) {
+      font-size: 20px;
+    }
+    @media (min-width: $bp-lg) {
+      font-size: 22px;
+    }
+  }
+  &.-text-large,&.-text-large p {
+    line-height: 1.2;
+    font-size: 24px;
+    @media (min-width: $bp-md) {
+      font-size: 28px;
+    }
+    @media (min-width: $bp-lg) {
+      font-size: 32px;
+    }
+  }
+  &.-unset {
+    text-transform: unset;
+  }
+}
+
+.wysiwyg {
+  &.-text-small,&.-text-small p {
+    font-size: 16px;
+    @media (min-width: $bp-md) {
+      font-size: 16px;
+    }
+    @media (min-width: $bp-lg) {
+      font-size: 16px;
+    }
+  }
+  p{
+    padding-bottom: 15px;
+    &:last-child {
+      padding-bottom: 0;
+    }
+  }
+  bold, strong{
+    font-family: $paragrapFontBold;
+    font-weight: 400!important;
+  }
+  ul {
+    li {
+      margin-bottom: 1.5rem;
+    }
+  }
+
+  &.LandourText {
+    .-text-large,
+    .-text-medium {
+      font-family: $headingFont;
+      font-weight: 600;
+      text-transform: uppercase;
+    }
+    p {
+      font-family: $paragrapFont;
+      text-transform: none;
+    }
+  }
+}
+
+
+
+.project-media-with-text ul, .project-media-with-text ol {
+  font-family: $paragrapFont;
+  font-size: 16px;
+  line-height: 1.6;
+  margin: 0 0 1.5em 1.5em;
+  padding: 0;
+  @media (min-width: $bp-md) {
+    font-size: 17px;
+  }
+  @media (min-width: $bp-lg) {
+    font-size: 18px;
+  }
+}
+
+ul, ol{
+  color: inherit;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  li{
+    font-family: inherit;
+    font-size: inherit;
+    line-height: inherit;
+    margin-bottom: 0.5em;
+  }
+}
+
+.project-media-with-text ul {
+  list-style: initial !important;
+  // list-style-type: disc;
+}
+
+
+.project-media-with-text ol {
+  list-style: initial !important;
+  // list-style-type: decimal;
+}
+
+table {
+  tr {
+    th {
+      font-family: $paragrapFont;
+      // @extend .fw-500;
+      font-weight: normal;
+      font-size: 16px;
+      line-height: 1.5;
+      @extend .text-color;
+    }
+    td {
+      @extend .p;
+    }
+  }
+}
+
+b,
+strong,
+strong.p {
+  @extend .fw-600;
+}
+
+a {
+  font-size: inherit;
+  line-height: inherit;
+  font-weight: inherit;
+  font-family: inherit;
+  color: inherit;
+  text-decoration: underline;
+
+  &:hover {
+    color: $color-orange !important;
+  }
+
+  // Sizing Classes
+  &.-link-small {
+    font-size: 14px;
+  }
+  &.-link-large {
+    font-size: 22px;
+    line-height: 1.6;
+  }
+  //Font Classing
+  &.-condensed {
+    text-transform: uppercase;
+  }
+  &.-unset {
+    text-decoration: unset;
+    text-transform: unset;
+  }
+}
+
+.textFit {
+  width: 100%;
+  font-size: 60px; 
+  display: block;
+  text-align: left;
+  white-space: nowrap;
+  overflow: hidden;
+  line-height: .9;
+}
+
+mark {
+  background-color: transparent;
+  color: $color-orange;
+  padding: 0;
+} 

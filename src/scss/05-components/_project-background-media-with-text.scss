@@ -1,0 +1,48 @@
+/* use for MP4 & WEBM BG video embed */
+.project-background-media-with-text {
+    @extend .d-flex;
+    @extend .flex-column;
+    @extend .justify-content-center;
+    @extend .align-items-start;
+    position: relative;
+
+    @extend .p-40px;
+    @extend .p-md-50px;
+    min-height: 100vh;
+
+    background-repeat: no-repeat;
+    background-size: cover;
+
+    &>.video {
+        width: 100vw;
+        height: 100vh;
+        object-fit: cover;
+        position: absolute;
+        bottom: 0;
+        right: 0;
+        z-index: -2;
+    }
+
+    // & > .video-desktop {
+    //     // @extend .d-none;
+    //     @extend .d-flex;
+    // }
+    // & > .video-mob {
+    //     @extend .d-flex;
+    //     @extend .d-md-none;
+    // }
+    >.text-block {
+        @extend .col-12;
+        @extend .col-lg-8;
+        margin: 0;
+
+        &.-half-width {
+            @extend .col-lg-6;
+        }
+
+        >.-heading-small {
+            @extend .fw-400;
+            @extend .pb-20px;
+        }
+    }
+}

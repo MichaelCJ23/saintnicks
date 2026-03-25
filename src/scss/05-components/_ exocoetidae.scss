@@ -1,0 +1,135 @@
+.exocoetidae {
+    @extend .fullpage-center-align;
+    @extend .d-flex;
+    @extend .flex-column;
+    @extend .justify-content-center;
+    @extend .align-items-center;
+    text-align: center;
+
+    @extend .pt-120px;
+    @extend .pb-60px;
+
+    @extend .py-sm-80px;
+    
+    @extend .pt-xl-120px;
+    @extend .pb-xl-170px;
+
+    &.-bgBlack{
+      background-color: $black;
+      p{
+        color: $white;
+      }
+    }
+    
+
+    &.-eighty-five {
+        min-height: 85vh;
+    }
+
+    &.-fit-content {
+        min-height: fit-content;
+    }
+
+    h1{
+      @extend .text;
+      @extend .-text-medium;
+      @extend .fw-light;
+      @extend .m-0;
+      @extend .p-0;
+    }
+
+    h3 {
+        @extend .m-0;
+        @extend .pb-30px;
+      }
+    
+      hr {
+        @extend .p-0;
+        margin-top: 1.875rem;
+        margin-bottom: 1.875rem;
+        border: bottom solid;
+      }
+    
+      ul,
+      ol {
+        @extend .pb-30px;
+        padding: 0;
+        list-style-type: none;
+    
+        li {
+          @extend .text;
+          position: relative;
+          @extend .pl-30px;
+          @extend .m-0;
+          @extend .pb-15px;
+    
+          &:before {
+            position: absolute;
+            top: 0;
+            left: 0;
+          }
+        }
+      }
+    
+      ul {
+        li {
+          &:before {
+            content: "\2022";
+          }
+        }
+      }
+    
+      ol {
+        li {
+          counter-increment: item;
+    
+          &:before {
+            content: counter(item);
+          }
+        }
+      }
+    
+      .tiktok-embed {
+        height: 740px;
+      }
+    
+
+    //end
+
+    h2 {
+        @extend .pb-20px;
+    }
+
+    .text {       
+
+        p { 
+            @extend .m-0;
+            @extend .pb-40px;
+
+            font-size: rem(30px)!important;
+            line-height: 1.2;
+
+            &:last-child {
+                @extend .pb-0;
+            }
+        }
+    }
+
+    .footer {
+        @extend .d-flex;
+        @extend .justify-content-center;
+    }
+
+    .image {
+        &.-small {
+            width: 60px;
+            @extend .m-0;
+        }
+    }
+
+    strong {
+        font-weight: 600;
+        text-transform: uppercase;
+    }
+
+}

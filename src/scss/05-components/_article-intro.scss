@@ -1,0 +1,27 @@
+.article-intro {
+    @extend .w-100;
+    @extend .text-center;
+    @extend .pb-40px;
+    @extend .pb-md-60px;
+    @extend .d-flex;
+    @extend .flex-wrap;
+    @extend .justify-content-center;
+
+    >.columns {
+        @extend .col-10;
+        @extend .col-lg-8;
+        @extend .col-xl-6;
+
+        :last-child {
+            @extend .pb-0;
+        }
+    }
+
+    .heading {
+        @extend .pb-30px;
+    }
+    
+    h1 {
+        font-weight: 600 !important;
+    }
+}

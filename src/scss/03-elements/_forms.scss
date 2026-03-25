@@ -1,0 +1,188 @@
+::placeholder {
+  font-family: $navFont; // trade gothic in designs
+  opacity: 1; /* Firefox */
+  @extend .fw-400;
+  color: rgba(0, 0, 0, 0.6) !important;
+  font-size: 14px;
+}
+
+button[type="submit"],
+input[type="button"],
+input[type="submit"],
+input[type="reset"] {
+  border-radius: 0;
+  // @extend .button;
+  // @extend .button--white;
+  -webkit-appearance: none;
+  -webkit-text-size-adjust: 100%; //should prevent font size changing
+  &:focus,
+  &:active {
+    border-radius: 0;
+  }
+}
+
+input[type="text"],
+input[type="email"],
+input[type="tel"] {
+  font-family: $navFont;
+  @extend .fw-400;
+  color: $black;
+  border: 1px solid $black;
+  font-size: 14px;
+  line-height: 1.4;
+  background: $white;
+  border-radius: initial;
+  width: 100%;
+  padding: 10px;
+  -webkit-appearance: none;
+  -webkit-text-size-adjust: 100%; //should prevent font size changing
+  &:focus {
+    outline: none;
+    box-shadow: initial;
+    color: $black;
+  }
+}
+
+// input[type="file"] {
+//   width: 100%;
+//   padding: 10px;
+//   border: 1px solid #ccc;
+//   display: inline-block;
+//   padding: 6px 12px;
+//   cursor: pointer;
+// }
+
+input[type="search"] {
+  width: 130px;
+  height: 50px;
+  background: $lightGray url(../svg/icon--search--black.svg) no-repeat scroll
+    22px center;
+  font-size: 14px;
+  line-height: 1;
+  height: 50px;
+  border-radius: 5px;
+  font-size: 18px;
+  line-height: 25px;
+  appearance: none;
+  padding: 15px 20px 15px 60px;
+  border: 0;
+  box-shadow: none;
+  border-radius: unset;
+  &::placeholder {
+    font-family: $navFont; // trade gothic in designs
+    opacity: 1; /* Firefox */
+    @extend .fw-400;
+    color: rgba(0, 0, 0, 1) !important;
+    font-size: 14px;
+  }
+}
+
+/* clears the 'X' from Internet Explorer */
+input[type="search"]::-ms-clear {
+  display: none;
+  width: 0;
+  height: 0;
+}
+input[type="search"]::-ms-reveal {
+  display: none;
+  width: 0;
+  height: 0;
+}
+
+/* clears the 'X' from Chrome */
+input[type="search"]::-webkit-search-decoration,
+input[type="search"]::-webkit-search-cancel-button,
+input[type="search"]::-webkit-search-results-button,
+input[type="search"]::-webkit-search-results-decoration {
+  display: none;
+}
+
+textarea {
+  border-bottom: 1px solid $black;
+  background: $white;
+  padding: 10px;
+  font-family: $navFont;
+  @extend .fw-400;
+  font-size: 14px;
+  line-height: 1.4;
+  color: $black;
+  border-radius: 0;
+  width: 100%;
+  -webkit-appearance: none;
+  -webkit-text-size-adjust: 100%; //should prevent font size changing
+  &:focus {
+    outline: none;
+    box-shadow: initial;
+    color: $black;
+  }
+}
+
+label {
+  @extend .p;
+  color: $black;
+}
+
+select {
+  color: $black;
+  height: 50px;
+  border-radius: 5px;
+  background: #fff url(/wp-content/themes/wg-theme/svg/icon--chevron-down.svg)
+    no-repeat calc(100% - 25px) center;
+  font-size: 18px;
+  line-height: 25px;
+  -webkit-appearance: none;
+  -moz-appearance: none;
+  text-indent: 1px;
+  text-overflow: "";
+  padding: 0px 55px 0 25px;
+  border: 0;
+  box-shadow: none;
+  font-family: "Trade Gothic LT W05 Roman", Verdana, Arial, sans-serif !important;
+  width: 100%;
+  @media (min-width: $bp-md) {
+    width: auto;
+  }
+  option {
+    color: $black;
+  }
+}
+
+.custom-number-input {
+  max-width: 120px;
+  margin-right: 23px;
+  height: 51px;
+  border-radius: 0;
+  border-color: lightgrey;
+  box-shadow: none;
+  border-style: solid;
+  padding: 0 0 0 10px;
+  font-size: 16px;
+  border: none;
+  width: 160px;
+}
+
+//checkout page col-2 fix
+
+#customer_details {
+  .form-row {
+    display: block;
+  }
+  .col-1 {
+    padding-left: 0;
+  }
+  .col-2 {
+    padding-right: 0;
+  }
+  .col-1,
+  .col-2 {
+    max-width: none;
+  }
+}
+
+#order_review_heading {
+  margin-top: 40px;
+}
+
+#pa_models {
+  border: solid 1px lightgray;
+}

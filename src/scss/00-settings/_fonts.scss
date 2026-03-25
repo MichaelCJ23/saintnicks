@@ -1,0 +1,129 @@
+@font-face {
+  font-family: 'CooperBTLight';
+  src: url('/wp-content/themes/saintnicks/assets/fonts/CooperBT/CooperBTLight/font.woff') format('woff2'),
+        url('/wp-content/themes/saintnicks/assets/fonts/CooperBT/CooperBTLight/font.woff2') format('woff');
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'CooperBTStdMedium';
+  src: url('/wp-content/themes/saintnicks/assets/fonts/CooperBT/CooperBTStdMedium/font.woff') format('woff2'),
+        url('/wp-content/themes/saintnicks/assets/fonts/CooperBT/CooperBTStdMedium/font.woff2') format('woff');
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+
+// LANDOUR DISPLAY STYLES
+
+@font-face {
+  font-family: 'Landour';
+  src: url('/wp-content/themes/saintnicks/assets/fonts/Landour-LightDisplay.woff2') format('woff2'),
+        url('/wp-content/themes/saintnicks/assets/fonts/Landour-LightDisplay.woff') format('woff');
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Landour';
+  src: url('/wp-content/themes/saintnicks/assets/fonts/Landour-RegularDisplay.woff2') format('woff2'),
+        url('/wp-content/themes/saintnicks/assets/fonts/Landour-RegularDisplay.woff') format('woff');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+
+@font-face {
+  font-family: 'Landour';
+  src: url('/wp-content/themes/saintnicks/assets/fonts/Landour-MediumDisplay.woff2') format('woff2'),
+        url('/wp-content/themes/saintnicks/assets/fonts/Landour-MediumDisplay.woff') format('woff');
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Landour';
+  src: url('/wp-content/themes/saintnicks/assets/fonts/Landour-SemiBoldDisplay.woff2') format('woff2'),
+        url('/wp-content/themes/saintnicks/assets/fonts/Landour-SemiBoldDisplay.woff') format('woff');
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+// LANDOUR TEXT STYLES
+@font-face {
+  font-family: 'LandourText';
+  src: url('/wp-content/themes/saintnicks/assets/fonts/Landour-LightText.woff2') format('woff2'),
+        url('/wp-content/themes/saintnicks/assets/fonts/Landour-LightText.woff') format('woff');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'LandourText';
+  src: url('/wp-content/themes/saintnicks/assets/fonts/Landour-BoldText.woff2') format('woff2'),
+        url('/wp-content/themes/saintnicks/assets/fonts/Landour-BoldText.woff') format('woff');
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+$headingFont:  'Landour', sans-serif;
+$paragrapFont:  'CooperBTLight', sans-serif;
+$paragrapFontBold:  'CooperBTStdMedium', sans-serif;
+$navFont:  'CooperBTLight', sans-serif;
+
+// .fw-200 {
+//   font-weight: 200!important; // ExtraLight
+// }
+
+.fw-300 {
+  font-weight: 300!important; // Light Display
+}
+
+.fw-400 {
+  font-weight: 400!important;
+}
+
+// .fw-500 {
+//   font-weight: 500!important;
+
+.fw-600 {
+  font-weight: 600!important; // Medium Display
+}
+
+.fw-700 {
+  font-weight: 700!important; // SemiBold Display
+}
+
+// .fw-800 {
+//   font-weight: 800!important; // ExtBdDisplaylta
+// }
+
+// .fw-900 {
+//   font-weight: 900!important; // Black
+// }
+
+// LANDOR TEXT STYLES
+// .text-extra-light     { font-family: 'Landour', sans-serif; font-weight: 200; }
+.LandourText-light           { font-family: 'LandourText', sans-serif; font-weight: 400!important; }
+// .text-regular         { font-family: 'Landour', sans-serif; font-weight: normal; }
+// .text-medium          { font-family: 'Landour', sans-serif; font-weight: 500; }
+// .text-semi-bold       { font-family: 'Landour', sans-serif; font-weight: 600; }
+.LandourText-bold            { font-family: 'LandourText', sans-serif; font-weight: 700!important; }
+// .text-extra-bold      { font-family: 'Landour', sans-serif; font-weight: 800; }
+// .text-black           { font-family: 'Landour', sans-serif; font-weight: 900; }
+
+// LANDOR DISPLAY STYLES
+// .display-regular      { font-family: 'Landour', sans-serif; font-weight: 400; }
+// .display-semiBold       { font-family: 'Landour', sans-serif; font-weight: 700; }
+
+.text-normal {
+  text-transform: none !important;
+}

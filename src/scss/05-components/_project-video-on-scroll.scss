@@ -1,0 +1,42 @@
+
+
+// .project-video-on-scroll {
+//   min-height: 120vh !important;
+//     @extend .px-30px;
+//     position: relative;
+
+//     .test {
+//     width: 100%;
+//     top: 0px;
+//     }
+
+    #scrolly-video {
+        // height: 54vh;
+        // width: 30%;
+        // top: 50%;
+        // left: 50%;
+        // transform: translate(-50%, -50%);
+        @media (min-width: $bp-lg) {
+          & {
+          } 
+        }
+
+        video {
+            display: none !important;
+        }
+        canvas {
+          padding: 50px;
+            min-width: auto !important;
+            width: auto !important;
+            min-height: 80% !important;
+
+            @media (min-width: $bp-sm) {
+              padding: 0px;
+            }
+
+            // @media (min-width: $bp-md) {
+            //   min-width: 30% !important;
+            //   width: 30% !important;
+            // }
+        }
+    }

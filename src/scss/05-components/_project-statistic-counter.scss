@@ -1,0 +1,91 @@
+.project-statistic-counter {
+        .content-wrapper{
+            flex: 0 0 auto;
+            width: 100%;
+            border-color: $darkGray;
+            .border-container {
+                > .statistic {
+                    white-space: nowrap;
+                }
+                
+                // Remove any spacing between counter spans
+                .statvalue {
+                    display: inline;
+                    margin: 0;
+                    padding: 0;
+                    
+                    + span {
+                        margin-left: 0;
+                        padding-left: 0;
+                    }
+                }
+                
+                // Ensure no spacing between all spans in the counter
+                p {
+                    span {
+                        display: inline;
+                        margin: 0;
+                        padding: 0;
+                        
+                        + span {
+                            margin-left: 0;
+                            padding-left: 0;
+                        }
+                    }
+                }
+            }
+
+            h2 {
+                color: $color-orange;
+            }
+            
+            p {
+                color: $black; 
+            }
+        }
+
+    @media (min-width: $bp-sm) {
+        
+        .content-wrapper{
+            border-right: none;
+            border-left: 1px solid;
+            flex: 0 0 auto;
+            width: 50%;
+            align-content: center;
+        }
+
+        .content-wrapper:nth-child(odd) {
+            border-left: none;
+        }
+    }
+ 
+    @media (min-width: $bp-lg) {
+        .content-wrapper{
+        // border-right: 1px solid;
+        flex: 1 0 0%;
+            width: auto;
+        }
+
+        .content-wrapper:nth-child(odd) {
+            border-left: 1px solid;
+        }
+    }
+
+    .content-wrapper:last-child {
+        border-right: none;
+    }
+
+    .content-wrapper:first-child {
+        border: none;
+    }
+
+    &.bg-black {
+        .content-wrapper {
+            border-color: $color-orange;
+
+            h2, p {
+                color: $white;
+            }
+        }
+    }
+}

@@ -1,0 +1,35 @@
+.insights-card {
+  @extend .col-12;
+  @extend .col-sm-6;
+  @extend .col-md-4;
+  @extend .col-xl-3;
+  @extend .d-flex;
+  @extend .flex-column;
+  @extend .px-10px;
+  @extend .pb-30px;
+  @extend .pb-md-60px;
+
+  .body { 
+    @extend .w-100;
+    @extend .d-flex;
+    @extend .flex-wrap;
+  }
+
+  .title {
+    @extend .w-100;
+    @extend .pb-10px;
+    @extend .-unset;
+    @extend .text-decoration-none;
+  }
+
+  .description {
+    p {
+      @extend .text;
+      // @extend .-text-small;
+
+      &:last-child {
+        @extend .pb-0;
+      }
+    }
+  }
+}

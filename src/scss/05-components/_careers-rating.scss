@@ -1,0 +1,26 @@
+.careers-rating {
+    @extend .d-flex;
+    @extend .justify-content-center;
+    @extend .text-center;
+
+    .wrapper {
+        &>*:not(:last-child) {
+            @extend .pb-15px;
+        }
+
+        &:last-child {
+            @extend .pb-50px;
+        }
+
+        img {
+            width: 162px;
+        }
+
+        .description {
+            font-size: 13px;
+            @extend .fw-bold;
+            max-width: 220px;
+            @extend .text-decoration-underline;
+        }
+    }
+}

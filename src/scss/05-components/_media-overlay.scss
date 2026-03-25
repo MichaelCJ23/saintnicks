@@ -1,0 +1,22 @@
+.media-overlay {
+    position: absolute;
+    background: rgba(0,0,0,0.6);
+    top: 0;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    z-index: 0; 
+    @extend .w-100;
+
+    &.-preview { 
+        z-index: -1;
+    }
+
+    &.-projects-gradient{
+        background: linear-gradient(0deg, rgba(0,0,0,.5) 0%, rgba(0,0,0,0.5) 25%, rgba(0,0,0,.2) 50%, rgba(0,0,0,.2) 100%);
+        @media (min-width: $bp-md) {
+            background-color: transparent;
+            background: linear-gradient(90deg, rgba(0, 0, 0, .5) 0%, rgba(0, 0, 0, 0.5) 25%, rgba(0, 0, 0, .2) 50%, rgba(0, 0, 0, .2) 100%);
+        }
+    } 
+}

@@ -1,0 +1,43 @@
+/* use for MP4 & WEBM BG video embed */
+.article-background-image-with-text {
+    @extend .d-flex;
+    @extend .flex-column;
+    @extend .justify-content-center;
+    @extend .align-items-start;
+    position: relative;
+
+    @extend .p-40px;
+    @extend .p-md-50px;
+    min-height: 600px;
+    @extend .text-white;
+
+    background-repeat: no-repeat;
+    background-size: cover;
+
+    @media screen and (max-width: $bp-sm) {
+        min-height: auto;
+    }
+
+    // & > .video-desktop {
+    //     // @extend .d-none;
+    //     @extend .d-flex;
+    // }
+    // & > .video-mob {
+    //     @extend .d-flex;
+    //     @extend .d-md-none;
+    // }
+    >.text-block {
+        @extend .col-12;
+        @extend .col-sm-8;
+        @extend .col-lg-7;
+        @extend .col-xl-5;
+        margin: 0;
+        @extend .py-120px;
+        @extend .py-sm-0px;
+
+        >.-heading-small {
+            @extend .fw-400;
+            @extend .pb-20px;
+        }
+    }
+}

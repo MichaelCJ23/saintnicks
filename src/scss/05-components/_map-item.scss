@@ -1,0 +1,46 @@
+.map-item {
+    // @extend .col-12;
+    // @extend .col-md-6;
+    @extend .px-0px;
+    @extend .px-md-20px;
+    @extend .px-lg-40px;
+
+    &:first-child {
+        @extend .pb-40px;
+    }
+
+    @extend .pb-md-40px;
+    
+    img {
+        @extend .img-fluid;
+    }
+
+    >.info {
+        overflow: hidden;
+        @extend .pt-30px;
+        a {
+            @extend .text-decoration-none;
+        }
+    }
+}
+
+.map {
+    position: relative;
+    padding-bottom: 80%; // This is the aspect ratio
+    height: 0;
+    overflow: hidden;
+    .gm-svpc {
+        img {
+            position: static!important ;
+        }
+    }
+
+}
+
+.map iframe {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100% !important;
+    height: 100% !important;
+}

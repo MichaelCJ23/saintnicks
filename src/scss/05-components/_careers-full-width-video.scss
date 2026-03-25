@@ -1,0 +1,42 @@
+.careers-full-width-video {
+    // position: relative;
+
+    .textblock {
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+        z-index: 1;
+        .-careers-heading {
+            @extend .text-white;
+            @extend .text-center;
+            @extend .fw-bolder;
+            @extend .-unset;
+            font-size: 30px;
+            @media screen and (min-width: $bp-sm){
+                font-size: 55px;
+            }
+            @media screen and (min-width: $bp-md){
+                font-size: 75px;
+            }
+            line-height: 1;
+        }
+    }
+
+    img {
+        @extend .img-fluid;
+        @extend .w-100;
+        @extend .p-20px;
+        @extend .p-sm-40px;
+    }
+
+    .video-wrapper {
+        position: relative;
+        @extend .p-20px;
+        @extend .p-sm-40px;
+        video {
+            @extend .w-100;
+            @extend .img-fluid;
+        }
+    }
+}

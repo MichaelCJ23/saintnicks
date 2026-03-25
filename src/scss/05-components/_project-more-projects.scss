@@ -1,0 +1,94 @@
+.project-more-projects {
+    @extend .d-flex;
+    @extend .flex-wrap;
+    @extend .align-items-end;
+
+    .next,
+    .prev {
+        height: 500px;
+        @extend .col-12;
+        @extend .col-md-6;
+        @extend .d-flex;
+        @extend .flex-wrap;
+        @extend .p-50px;
+        @extend .align-items-end;
+        position: relative;
+        text-align: left !important;
+
+        // width: 100%;
+        overflow: hidden;
+
+        &.background {
+            background-size: cover;
+        }
+
+        >.video {
+            // width: 100%;
+            // height: 100%;
+            // -o-object-fit: cover;
+            // object-fit: cover;
+            // position: absolute;
+            // bottom: 0;
+            // right: 0;
+            // z-index: -1;
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            min-width: 101%;
+            min-height: 101%;
+            width: auto;
+            height: auto;
+            z-index: -2;
+            transform: translateX(-50%) translateY(-50%);
+        }
+    }
+
+    .next {
+        @extend .justify-content-end;
+    }
+
+    .prev {
+        // background-color: red;
+    }
+
+    .hero-text {
+        @extend .d-flex;
+        @extend .flex-column;
+
+        &.-next {
+            @extend .align-items-end;
+            text-align: right !important;
+        }
+
+        &:hover .bottom-arrow {
+            transform: translateX(0%);
+        }
+
+        .-heading-small {
+            @extend .text-white;
+            @extend .-unset;
+            @extend .fw-light;
+            @extend .pb-10px;
+            @extend .text-uppercase;
+        }
+
+        .-heading-xlarge {
+            // @extend .fw-bold;
+            @extend .text-white;
+            @extend .-unset;
+            @extend .pb-0px;
+            @extend .pb-10px;
+
+            &.description {
+                // @extend .fw-400;
+                font-size: 22px;
+
+                @media (min-width: $bp-sm) {
+                    font-size: 26px;
+                }
+
+                // @extend .pb-0px;
+            }
+        }
+    }
+}

@@ -1,0 +1,6 @@
+.article-image-grid {
+    .images {
+        @extend .px-sm-15px;
+        @extend .px-0px;
+    }
+}

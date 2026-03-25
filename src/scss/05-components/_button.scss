@@ -1,0 +1,42 @@
+.button-fish {
+  @extend .d-inline-flex;
+  @extend .align-items-center;
+  @extend .justify-content-center;
+  gap: 0px;
+  background-color: $black;
+  border: 1px solid $black;
+  border-radius: 999px;
+  padding: 4px 4px 4px 24px; 
+  text-decoration: none;
+  transition: transform 120ms ease, background-color 200ms ease, border-color 200ms ease;
+}
+
+.button-fish__label {
+  @extend .LandourText;
+  @extend .LandourText-light;
+  color: $white;
+//   font-size: 14px;
+//   line-height: 1;
+//   text-transform: uppercase;
+}
+
+.button-fish__icon {
+  @extend .d-inline-flex;
+  @extend .align-items-center;
+  @extend .justify-content-center;
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  background-color: $black;
+  flex-shrink: 0;
+
+  &:before {
+    content: "";
+    width: 23px;
+    height: 29px;
+    mask-image: url('/wp-content/themes/saintnicks/images/button__logo.svg');
+    mask-position: center;
+    mask-repeat: no-repeat;
+    background-color: $white;
+  }
+}

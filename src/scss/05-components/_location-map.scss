@@ -1,0 +1,11 @@
+.location-map {
+    @extend .d-flex;
+    @extend .flex-wrap;
+    @extend .px-0px;
+    @extend .px-md-40px;
+    @extend .pt-100px;
+    @extend .pb-50px;
+    @extend .justify-content-center;
+    @extend .align-items-start;
+    margin: 0 auto;
+}

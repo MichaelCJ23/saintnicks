@@ -1,0 +1,25 @@
+.newsletter-sign-up {
+    transition: opacity .3s ease-in-out;
+    video {
+        object-fit: cover;
+        height: 100%;
+        object-position: 30%;
+    }
+    .sign-up-content {
+        position: relative;
+        z-index: 2;
+        top: 0;
+        left: 0%;
+        width: 100%;
+        display: flex;
+        justify-content: center;
+        @media (min-width: $bp-sm){
+            left: 37%;
+            width: 63%; 
+        }
+        .brand-slogan {
+            // white-space: pre;
+            // text-align: right;
+        }
+    }
+}

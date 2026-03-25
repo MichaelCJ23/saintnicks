@@ -1,0 +1,148 @@
+.careers-staggered-block {
+    @extend .d-flex;
+    @extend .justify-content-center;
+    @extend .pb-100px;
+    // @extend .pt-0px;
+    // @extend .pt-md-40px;
+    margin: 0 auto;
+
+    .careers-container {
+        & {
+            @extend .col-10;
+            @extend .col-md-10;
+            display: inline-grid;
+            max-width: 1000px;
+            height: auto;
+            grid-auto-columns: auto;
+            grid-template-rows: auto;
+            grid-column-gap: 5rem;
+            grid-row-gap: 3rem;
+            grid-template-areas:
+                "content-2 content-2 content-2 content-2"
+                "content-1 content-1 content-1 content-1"
+                "content-3 content-3 content-3 content-3"
+                "content-4 content-4 content-4 content-4"
+                "content-5 content-5 content-5 content-5"
+                "content-6 content-6 content-6 content-6";
+        }
+
+        @media screen and (min-width: $bp-md) {
+            & {
+                grid-template-areas:
+                    "content-1 content-1 content-2 content-2"
+                    ".         .         content-2 content-2"
+                    "content-3 content-3 content-2 content-2"
+                    "content-3 content-3 .         .        "
+                    "content-3 content-3 .         .        "
+                    "content-3 content-3 content-4 content-4"
+                    ".         .         .         .        "
+                    ".         .         content-5 content-5"
+                    "content-6 content-6 content-5 content-5";
+            }
+        }
+
+    }
+
+    .content-1 {
+        grid-area: content-1;
+        @extend .pb-40px;
+        @extend .pb-md-0px;
+    }
+
+    .content-2 {
+        grid-area: content-2;
+    }
+
+    .content-3 {
+        grid-area: content-3;
+    }
+
+    .content-4 {
+        grid-area: content-4;
+        @extend .pb-40px;
+        @extend .pb-md-0px;
+    }
+
+    .content-5 {
+        grid-area: content-5;
+    }
+
+    .content-6 {
+        grid-area: content-6;
+        @extend .pb-40px;
+        @extend .pb-md-0px;
+    }
+
+    img {
+        width: 100%;
+        @extend .img-fluid;
+        @media screen and (min-width: $bp-md){
+            & {
+                width: 100%;
+                max-width: 400px;
+            }
+        }
+    }
+
+    .content-5 img {
+        width: 100%;
+        max-width: 100%;
+        @media screen and (min-width: $bp-sm){
+            & {
+                width: 100%;
+                max-width: 300px;
+            }
+        }
+    }
+
+    .description {
+        @extend .pb-30px;
+    }
+
+    .benefits {
+        font-size: 13px;
+        @extend .fw-bold;
+    }
+
+    .-heading-small {
+        @extend .pb-20px;
+        font-weight: bold;
+        font-family: "Landour", sans-serif;
+    }
+
+    a {
+        @extend .text-decoration-none;
+    }
+
+
+
+
+
+
+    /* OTHER STYLES */
+
+    .item {
+        display: flex;
+        align-items: flex-start;
+        flex-direction: column;
+        justify-content: center;
+
+        &.-end, &.-center, &.-start {
+            align-items: center;
+        }
+
+        @media screen and (min-width: $bp-md) {
+            &.-start {
+                align-items: flex-start;
+            }
+    
+            &.-center {
+                align-items: center;
+            }
+    
+            &.-end {
+                align-items: end;
+            }
+        }
+    }
+}

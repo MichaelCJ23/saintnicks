@@ -1,0 +1,108 @@
+.select-dropdown {
+	position: relative;
+	display: inline-block;
+	max-width: 100%;
+    border: none;
+
+	&__button {
+        width: 100%;
+		padding: 10px 35px 10px 0px;
+		background-color: transparent;
+		color: $darkGray;
+        border: none;
+		cursor: pointer;
+		text-align: left;
+        border-bottom: 1px solid $darkGray;
+        position: relative;
+		// @media(min-width:$bp-md){
+		// 	width: 30%;
+		// }
+
+        &.active::after {
+            rotate: 180deg;
+        }
+
+        &::after {
+            content: '';
+            position: absolute;
+            width: 20px;
+            height: 20px;
+            // background-color: red;
+            right: 10px;
+            background-image: url('../saintnicks/images/icon--dropdown-arrow.svg');
+            background-size: contain;
+            background-position: center;
+            background-repeat: no-repeat;
+        }
+
+		&::focus {
+			outline: none;
+		}
+
+		.zmdi-chevron-down {
+			position: absolute;
+			right: 10px;
+			top: 12px;
+		}
+
+        span {
+            @extend .heading;
+            @extend .-heading-small;
+            @extend .-condensed;
+        }
+		&--light {
+			color: $color-orange;
+			border-bottom: 1px solid $color-orange;
+		}
+	}
+
+	&__list {
+        width: 100%;
+		position: absolute;
+		display: block;
+		left: 0;
+		right: 0;
+		max-height: 300px;
+		overflow: auto;
+		margin: 0;
+		padding: 0;
+		list-style-type: none;
+		opacity: 0;
+		pointer-events: none;
+		transform-origin: top left;
+		transform: scale(1,0);
+		z-index: 2;
+		li{
+			margin: 0;
+		}
+
+		&.active {
+			opacity: 1;
+			pointer-events: auto;
+			transform: scale(1,1);
+
+		}
+
+		// @media(min-width:$bp-md){
+		// 	width: 30%;
+		// }
+	}
+	&__list-item {
+		display: block;
+		list-style-type: none;
+		padding: 15px;
+		background: #fff;
+		border-top: 1px solid $lightGray;
+		font-size: 14px;
+		line-height: 1.4;
+		cursor: pointer;
+		color: $darkGray;
+        @extend .heading;
+            @extend .-heading-small;
+            @extend .-condensed;
+			
+			> a {
+				text-decoration: none !important;
+			}
+	}
+}

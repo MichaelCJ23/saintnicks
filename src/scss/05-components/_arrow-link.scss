@@ -1,0 +1,206 @@
+.arrow-link {
+  @extend .d-flex;
+  @extend .align-items-center;
+
+  // Default: orange
+  --arrow-color: #{$color-orange};
+  --arrow-bg-color: #{$color-orange};
+  --text-color: #{$color-orange};
+
+  transition: transform 100ms ease-in-out;
+
+  &:active,&:focus{
+    transform: scale(1);
+  }
+
+  &:hover {
+    // transform: scale(1.05);
+    
+    .arrow:before {
+      width: 110px;
+      background-color: var(--arrow-bg-color) !important;
+    }
+    
+    .arrow {
+      color: var(--arrow-color) !important;
+      
+      &.-black, &.-white, &.-dark-grey {
+        color: var(--arrow-color) !important;
+        
+        &:before {
+          background-color: var(--arrow-bg-color) !important;
+        }
+      }
+    }
+    
+    .LandourText {
+      color: var(--text-color);
+    }
+    
+    .bg-orange & {
+      .arrow.-black{
+        &:before{
+          background-color: $white;
+        }
+      }
+      .LandourText{
+        color: $white;
+      }
+    }
+  }
+  
+  .arrow {
+    display: inline-block;
+    text-decoration: none;
+    color: var(--arrow-color);
+    @extend .d-flex;
+
+    &:before {
+      content: "";
+      background-color: var(--arrow-bg-color);
+      mask-image: url('/wp-content/themes/saintnicks/images/arrow-link.svg');
+      mask-position: center right;
+      width: 80px;
+      height: 30px;
+      margin-right: 8px;
+      display: inline-block;
+      vertical-align: middle;
+      transform: translateY(0px);
+      transition: width 300ms ease;
+      text-decoration: none;
+    }
+    
+    &.-left {
+      transform: rotate(180deg);
+    }
+
+    &.-large {
+      &:before {
+        width: 80px;
+        height: 40px;
+      }
+
+      .arrow-link:hover & {
+        &:before {
+          width: 165px;
+        }
+      }
+    }
+  }
+
+  >p {
+    .-LandourText-small {
+      @extend .LandourText;
+      @extend .-LandourText-small;
+      @extend .LandourText-bold;
+      @extend .fw-400;
+    }
+
+    .-LandourText-normal {
+      @extend .LandourText;
+      @extend .LandourText-light;
+    }
+  }
+
+}
+
+// Modifier classes OUTSIDE the .arrow-link block
+.arrow-link.-orange {
+  --arrow-color: #{$color-orange};
+  --arrow-bg-color: #{$color-orange};
+  --text-color: #{$color-orange};
+  
+  .arrow {
+    color: #{$color-orange} !important;
+    
+    &:before {
+      background-color: #{$color-orange} !important;
+    }
+  }
+  
+  .LandourText {
+    color: #{$color-orange} !important;
+  }
+}
+.arrow-link.-white {
+  --arrow-color: #{$white} !important;
+  --arrow-bg-color: #{$white} !important;
+  --text-color: #{$white} !important;
+  
+  .arrow {
+    color: #{$white} !important;
+    
+    &:before {
+      background-color: #{$white} !important;
+    }
+  }
+  
+  .LandourText {
+    color: #{$white} !important;
+  }
+}
+.arrow-link.-black {
+  --arrow-color: #{$black} !important;
+  --arrow-bg-color: #{$black} !important;
+  --text-color: #{$black} !important;
+  
+  .arrow {
+    color: #{$black} !important;
+    
+    &:before {
+      background-color: #{$black} !important;
+    }
+  }
+  
+  .LandourText {
+    color: #{$black} !important;
+  }
+}
+.arrow-link.-dark-grey {
+  --arrow-color: #{$darkGray} !important;
+  --arrow-bg-color: #{$darkGray} !important;
+  --text-color: #{$darkGray} !important;
+  
+  .arrow {
+    color: #{$darkGray} !important;
+    
+    &:before {
+      background-color: #{$darkGray} !important;
+    }
+  }
+  
+  .LandourText {
+    color: #{$darkGray} !important;
+  }
+}
+
+// Arrow-only modifiers
+.arrow-link.-arrow-orange {
+  .arrow {
+    color: #{$color-orange} !important;
+    
+    &:before {
+      background-color: #{$color-orange} !important;
+    }
+  }
+}
+
+.arrow-link.-arrow-white {
+  .arrow {
+    color: #{$white} !important;
+    
+    &:before {
+      background-color: #{$white} !important;
+    }
+  }
+}
+
+.arrow-link.-arrow-black {
+  .arrow {
+    color: #{$black} !important;
+    
+    &:before {
+      background-color: #{$black} !important;
+    }
+  }
+}

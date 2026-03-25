@@ -1,0 +1,16 @@
+.newsletter-two-column {
+    .form {
+        input::placeholder {
+            color: hotpink;
+        }
+    }
+    .content {
+        gap: 50px;
+    }
+    .item {
+        text-align: center;
+        @media (min-width: $bp-sm){
+            text-align: left;
+        }
+    }
+}

@@ -1,0 +1,38 @@
+.full-screen-carousel {
+    position: relative;
+    .slick-full-screen-carousel {
+        .slick-slide {
+            > div {
+                display: flex;
+                img {
+                object-fit: cover;
+                max-height: 100vh;
+                }
+            } 
+        }
+    }
+    .slick-arrow {
+        position: absolute;
+        top: 50%;
+        transform: translateY(-50%);
+        display: inline-block;
+        cursor: pointer;
+        z-index: 1;
+        width: 60px;
+        height: 60px;
+        filter: drop-shadow(2px 7px 9px rgba(0,0,0,0.5));
+        -webkit-filter: drop-shadow(2px 7px 9px rgba(0,0,0,0.5));
+
+        // width: 60px;
+        &.slick-arrow-left {
+            left: 0;
+            margin-left: 2%;
+        }
+
+        // width: 60px;
+        &.slick-arrow-right {
+            right: 0;
+            margin-right: 2%;
+        }
+    }
+}

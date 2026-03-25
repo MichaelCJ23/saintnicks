@@ -1,0 +1,363 @@
+.form {
+    .wpcf7-form {
+
+        .wpcf7-form-control-wrap {
+            width: 100%;
+        }
+    
+        .label-wrapper {
+            position: relative;
+            padding-bottom: 20px;
+            @extend .d-flex;
+            width: 100%;
+    
+            label {
+                color: $black !important;
+
+                .required {
+                    color: $color-orange !important;
+                    font-size: 16px;
+                    font-weight: bold;
+                }
+            }
+    
+            .-heading-small {
+                @extend .text-white;
+                @extend .pb-0px;
+                position: absolute;
+                top: 8%;
+                left: 0;
+                font-size: 13px;
+                color: $black !important;
+    
+                // &.-careers {
+                //     color: $black !important;
+                // }
+            }
+        }
+    
+        input {
+            &::placeholder {
+                color: $black !important;
+                opacity: 1;
+                /* Firefox */
+                text-transform: uppercase;
+            }
+        }
+    
+        input[type=submit] {
+            // text-indent: -999px;
+    
+            &.-careers {
+                text-indent: 0px;
+            }
+        }
+
+        textarea{
+            color: $black;
+            background-color: transparent;
+            border: none;
+            border-bottom: 1px solid $black;
+            padding: 0;
+            transition: all .3s;
+            padding: 15px;
+        }
+
+        .inputfile {
+            width: 0.1px;
+            height: 0.1px;
+            opacity: 0;
+            overflow: hidden;
+            position: absolute;
+            z-index: -1;
+        }
+
+        .inputfile + label {
+            font-size: 1.25em;
+            font-weight: 600;
+            color: white;
+            background-color: black;
+            display: inline-block;
+        }
+
+        .inputfile + label {
+            cursor: pointer; /* "hand" cursor */
+        }
+
+        .inputfile:focus + label {
+            outline: 1px dotted #000;
+            outline: -webkit-focus-ring-color auto 5px;
+        }
+        
+        .inputfile:focus + label,
+        .inputfile + label:hover {
+            background-color: red;
+        }
+    
+        input[type=text],
+        input[type=email],
+        input[type=tel] {
+            color: $black;
+            background-color: transparent;
+            border: none;
+            border-bottom: 1px solid $black;
+            padding: 5px;
+            margin-top: 0;
+            transition: margin-top 0.3s, padding 0.3s;
+    
+            &.-careers {
+                border-bottom: 1px solid $black;
+                color: $black;
+            }
+    
+            &:focus,
+            &.hasText {
+                margin-top: 25px;
+            }
+        }
+    
+        input[type=submit],
+        .wpcf7-submit {
+            @extend .button-with-arrow; 
+            background-color: transparent !important;
+            box-shadow: none !important;
+            border: 1px solid $color-orange !important;
+            color: $black !important;
+            width: auto;
+            height: auto;
+            min-width: 160px;
+            padding: 14px 20px;
+            display: inline-flex;
+            align-items: center;
+            justify-content: flex-start;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+            font-size: 14px;
+            font-weight: 500;
+            text-transform: uppercase;
+            text-decoration: none;
+            transition: transform 100ms ease-in-out, background 0.2s, color 0.2s;
+            cursor: pointer;
+            border-radius: 110px;
+            // Removed &::before arrow pseudo-element to prevent double arrow
+            // Text styles to match .headline
+            &::-webkit-input-placeholder, &::placeholder {
+                color: $black;
+                font-size: 14px;
+                font-weight: 500;
+                text-transform: uppercase;
+            }
+            // Hover/active
+            &:hover {
+                // transform: scale(1.05);
+                color: $color-orange !important;
+                .arrow:before { 
+                    background-color: $color-orange !important;
+                    width: 60px;
+                }
+            }
+            &:active {
+                transform: scale(1);
+            }
+            // Variant: -white
+            &.-white {
+                color: $white !important;
+                border: 1px solid $white !important;
+                background: transparent !important;
+                .arrow {
+                    background: none;
+                    &.-white:before { background-color: $white !important; }
+                }
+                &:hover {
+                    color: $color-orange !important;
+                    background: transparent !important;
+                    .arrow.-white:before { 
+                        background-color: $color-orange !important;
+                        width: 60px;
+                    }
+                }
+            }
+            // Variant: -black
+            &.-black {
+                background: transparent !important;
+                color: $black !important;
+                border: 1px solid $color-orange !important;
+                .arrow {
+                    &.-black:before { background-color: $black !important; }
+                }
+                .headline { color: $black !important; }
+                &:hover {
+                    color: $color-orange !important;
+                    .arrow.-black:before { 
+                        background-color: $color-orange !important;
+                        width: 60px;
+                    }
+                    .headline { color: $color-orange !important; }
+                }
+            }
+        }
+    
+        label {
+            color: $black !important;
+            // text-transform: uppercase;
+            
+            .required {
+                color: $color-orange !important;
+                font-size: 16px;
+                font-weight: bold;
+            }
+        }
+    
+        .wpcf7-list-item {
+            margin: 0;
+    
+            .wpcf7-list-item-label {
+                color: $black !important;
+                font-size: 13px;
+                @extend .fw-light;
+    
+                &::before {
+                    padding: 0 5px;
+                }
+            }
+        }
+    
+    }
+    
+    &.-dark {
+        .wpcf7-form {
+
+            .label-wrapper {
+        
+                label {
+                    color: $white !important;
+                }
+        
+                .-heading-small {
+                    @extend .text-white;
+                    color: $white !important;
+                }
+            }
+        
+            input[type=text],
+            input[type=email],
+            input[type=tel] {
+                border-bottom: 1px solid $white;
+                color: $white;
+        
+            }
+        
+            input[type=submit],
+            .wpcf7-submit {
+                background-color: transparent !important;
+                color: $white !important;
+                border: 1px solid $color-orange !important;
+                .arrow {
+                    &.-white:before { background-color: $white !important; }
+                }
+                &:hover {
+                    color: $color-orange !important;
+                    border-color: $color-orange !important;
+                    .arrow.-white:before { 
+                        background-color: $color-orange !important;
+                        width: 60px;
+                    }
+                }
+            }
+        
+            textarea {
+                border-bottom: 1px solid $white !important;
+                color: $white;
+                background: transparent;
+            }
+        
+            label {
+                color: $white !important;
+            }
+        
+            .wpcf7-list-item {
+        
+                .wpcf7-list-item-label {
+                    color: $white !important;
+                }
+            }
+        
+        }
+        .wpcf7-form-control-wrap {
+            textarea {
+                border-bottom: 1.5px solid $white !important;
+                color: $white !important;
+                background: transparent !important;
+            }
+            input[type=submit],
+            .wpcf7-submit {
+                background-color: transparent !important;
+                color: $white !important;
+                border: 1.5px solid $white !important;
+                // Optionally, update arrow color if needed
+                .arrow {
+                    &.-white:before { background-color: $white !important; }
+                }
+                .headline {
+                    color: $white !important;
+                }
+                &:hover {
+                    color: $color-orange !important;
+                    border-color: $color-orange !important;
+                    .arrow.-white:before { 
+                        background-color: $color-orange !important;
+                        width: 60px;
+                    }
+                    .headline { color: $color-orange !important; }
+                }
+            }
+        }
+    }
+
+    .wpcf7 form.sent .wpcf7-response-output,
+    .wpcf7 form.invalid .wpcf7-response-output,
+    .wpcf7 form.unaccepted .wpcf7-response-output,
+    .wpcf7 form.payment-required .wpcf7-response-output,
+    .wpcf7 form.spam .wpcf7-response-output,
+    .wpcf7-not-valid-tip {
+        color: $color-orange;
+        border: none;
+        margin: 1em 0em 1em;
+        border: none;
+        padding: 0;
+        font-size: 18px;
+        @extend .fw-300;
+    }
+
+    .wpcf7-not-valid-tip {
+        margin-top: 1em;
+        margin-bottom: 0em;
+    }
+
+    .wpcf7 form.sent .wpcf7-response-output {
+        color: $white;
+    }
+}
+
+.promo--contact-form .wpcf7 form.sent .wpcf7-response-output{
+    color: $black;
+}
+
+.promo--contact-form.-dark .wpcf7 form.sent .wpcf7-response-output{
+    color: $white;
+}
+
+// Chrome autofill fix
+.wpcf7-form input:-webkit-autofill,
+.wpcf7-form textarea:-webkit-autofill,
+.wpcf7-form select:-webkit-autofill {
+  padding-top: 5px !important;
+  padding-bottom: 5px !important;
+  -webkit-box-shadow: 0 0 0 1000px white inset !important;
+  box-shadow: 0 0 0 1000px white inset !important;
+  -webkit-text-fill-color: inherit !important;
+  color: inherit !important;
+  background-color: transparent !important;
+  transition: background-color 9999s ease-in-out 0s;
+}

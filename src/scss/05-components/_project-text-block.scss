@@ -1,0 +1,19 @@
+.project-text-block {
+    @extend .d-flex;
+    @extend .justify-content-center;
+    @extend .align-items-center;
+
+    @extend .pb-40px;
+    @extend .pb-md-60px;
+
+    >.wrapper {
+
+        >.heading {
+            @extend .pb-15px;
+        }
+
+        span {
+            @extend .fw-bold;
+        }
+    }
+}

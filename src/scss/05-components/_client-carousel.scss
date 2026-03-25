@@ -1,0 +1,9 @@
+.client-carousel {
+    &__wrapper {
+        border-right: 1px solid #ff3503;
+    }
+    .slick-clients:not(.slick-initialized) > .d-flex:last-child
+        .client-carousel__wrapper {
+        border-right: none;
+    }
+}

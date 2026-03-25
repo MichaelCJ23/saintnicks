@@ -1,0 +1,14 @@
+.service-filter {
+    transition: color 0.3s ease;
+    text-decoration: none !important;
+    
+    &.active {
+        color: $color-orange !important;
+        // font-weight: bold;
+        text-decoration: underline !important;
+    }
+    
+    &:hover {
+        color: $color-orange;
+    }
+} 

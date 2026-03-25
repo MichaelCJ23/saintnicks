@@ -1,0 +1,22 @@
+.article-caption {
+    // @extend .pt-30px;
+    // @extend .d-flex;
+    // @extend .flex-wrap;
+    // @extend .justify-content-center;
+
+    >.columns {
+        @extend .col-10;
+        @extend .col-lg-8;
+        @extend .col-xl-6;
+
+        :last-child {
+            @extend .pb-0;
+        }
+
+        p {
+            font-size: 1rem;
+            font-weight: 500;
+            line-height: 1.2;
+        }
+    }
+}

@@ -1,0 +1,17 @@
+// Small devices (landscape phones, 576px and up)
+// @media (min-width: $bp-sm) { ... }
+$bp-sm: 576px;
+
+// Medium devices (tablets, 768px and up)
+// @media (min-width: $bp-md) { ... }
+$bp-md: 768px;
+
+// Large devices (desktops, 992px and up)
+// @media (min-width: $bp-lg) { ... }
+$bp-lg: 992px;
+
+// Extra large devices (large desktops, 1200px and up)
+// @media (min-width: $bp-xl) { ... }
+$bp-xl: 1200px;
+ 
+$bp-xxl: 1440px;

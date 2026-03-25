@@ -1,0 +1,52 @@
+.project-results {
+    min-height: 70vh;
+    @extend .d-flex;
+    @extend .justify-content-center;
+    @extend .align-items-center;
+    @extend .flex-column;
+    @extend .text-center;
+    @extend .py-0px;
+
+    margin: 0 auto;
+
+    position: relative;
+
+    >.result {
+
+        >.heading {
+            @extend .pb-30px;
+        }
+
+        >.statement {
+            @extend .pb-30px;
+        }
+    }
+
+    >.socials {
+        @extend .d-flex;
+        @extend .justify-content-center;
+        @extend .align-items-center;
+        @extend .p-20px;
+
+        position: absolute;
+        bottom: 0;
+
+        background-color: $white;
+        width: 100%;
+
+        p {
+            font-size: 12px;
+            @extend .d-block;
+        }
+
+        a {
+            @extend .text-decoration-none;
+            width: 25px;
+
+            &:not(:first-child),
+            &:not(:last-child) {
+                margin: 0 15px;
+            }
+        }
+    }
+}

@@ -1,0 +1,39 @@
+/* SLICK */
+.slick-dots{
+  padding-left: 0;
+  list-style: none;
+  text-align: center;
+}
+
+.slick-dots li{
+  display: inline-block;
+  padding: 0 5px;
+}
+
+.slick-dots li.slick-active button{
+  background: $color-orange;
+}
+
+.slick-dots li button{
+  -webkit-appearance: unset;
+  padding: 0;
+  margin: 0;
+  border: 0;
+  background: #e9e9e9;
+  /* text-indent: -999px; */
+  font-size: 0;
+  color: transparent;
+  width: 40px;
+  height: 4px;
+}
+
+
+// fix for insights carousel when less than 4 cards on desktop
+.slick-list,.slick-track{
+  min-width: 100%;
+}
+
+.slick-services-insights .slick-track{
+  @extend .d-flex;
+  @extend .justify-content-center;
+}

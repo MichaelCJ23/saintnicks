@@ -1,0 +1,17 @@
+.insights-authors-heading .socialLink {
+  @extend .text-decoration-none;
+  position: relative;
+  @extend .pl-25px;
+
+  &::before {
+      content: '';
+      width: 14px;
+      height: 14px;
+      background-color: $color-orange;
+      position: absolute;
+      top: 50%;
+      transform: translateY(-50%);
+      left: 0;
+      border-radius: 50%;
+  }
+}

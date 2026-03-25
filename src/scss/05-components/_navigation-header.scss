@@ -1,0 +1,564 @@
+/* variables */
+:root {
+    --black: #000;
+    --white: #fff;
+    --color-1: #000;
+    --gutter: 2rem;
+    /* this value is going to be changed by javascript */
+    --replace-offset: -0%;
+    --replace-offset-2: calc((100% - var(--replace-offset)) * -1)
+}
+
+
+.navigation-header {
+    >.wrapper {
+        @extend .d-flex;
+        @extend .p-25px;
+        position: fixed;
+        top: 0; 
+        left: 0;
+        right: 0;
+        z-index: 999;
+        @extend .justify-content-between;
+
+        .logo {
+            &.-fp-logo {
+                position: absolute;
+                top: 27px;
+                left: 26px;
+                width: 130px;
+                height: 50px;   
+            }
+        }
+
+        .header {
+            position: absolute;
+            top: 25px;
+            left: 25px;
+            // width: 130px;
+            // height: 50px;
+            width: 181px;
+            height: 37px;
+
+        
+                /* align content above each other without absolute */
+                .js-replace {
+                    display: grid;
+                }
+
+                .js-replace__item {
+                    grid-row: -1 / 1;
+                    grid-column: -1 / 1;
+                    overflow: hidden;
+                    will-change: transform;
+                }
+
+                /* item to replace with */
+                .js-replace__item {
+                    transform: translateY(calc(var(--replace-offset) * 1));
+                }
+
+                .js-replace__content {
+                    /* fixes problem with calculating correct height in js */
+                    border: 1px solid transparent;
+                    will-change: transform;
+
+                    transform: translateY(calc(var(--replace-offset) * -1));
+                }
+
+                /* previous replace item*/
+                .js-replace__item--active {
+                    transform: translateY(calc(var(--replace-offset-2) * 1));
+                }
+
+                .js-replace__item--active .js-replace__content {
+                    transform: translateY(calc(var(--replace-offset-2) * -1));
+                }
+
+
+                /* REVERSE ANIMATION */
+                .js-replace--reverse .js-replace__item {
+                    transform: translateY(calc(var(--replace-offset-2) * 1));
+                }
+
+                .js-replace--reverse .js-replace__content {
+                    transform: translateY(calc(var(--replace-offset-2) * -1));
+                }
+
+                /* previous replace item*/
+                .js-replace--reverse .js-replace__item--active {
+                    transform: translateY(calc(var(--replace-offset) * 1));
+                }
+
+                .js-replace--reverse .js-replace__item--active .js-replace__content {
+                    transform: translateY(calc(var(--replace-offset) * -1));
+                }
+
+                // :not(.blurred) 
+
+                
+                
+        }
+
+        >.menu-btn {
+            display: flex;
+            @extend .justify-content-center;
+            @extend .align-items-center;
+            position: relative;
+
+            cursor: pointer;
+            background: $color-orange;
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+
+            >.middle,
+            >.middle::before,
+            >.middle::after {
+                width: 16px;
+                height: 2px;
+                background-color: white;
+                transition: all .5s;
+                border-radius: 20px;
+            }
+
+            >.middle::before,
+            >.middle::after {
+                position: absolute;
+                content: '';
+                visibility: visible;
+            }
+
+            >.middle::before {
+                transform: translateY(-6px);
+            }
+
+            >.middle::after {
+                transform: translateY(6px);
+            }
+
+            /* ANIMATION CLASSES */
+            &.animate .middle::before {
+                animation: topLine 1s forwards ease-out;
+                -webkit-animation: topLine 1s forwards ease-out;
+            }
+
+            &.animate .middle::after {
+                animation: bottomLine 1s forwards ease-out;
+                -webkit-animation: bottomLine 1s forwards ease-out;
+            }
+
+            &.animate .middle {
+                animation: middleLine 1s forwards ease-out;
+                -webkit-animation: middleLine 1s forwards ease-out;
+            }
+
+            &.animate-reverse .middle::before {
+                animation: topLine-reverse 1s forwards ease-out;
+                -webkit-animation: topLine-reverse 1s forwards ease-out;
+            }
+
+            &.animate-reverse .middle::after {
+                animation: bottomLine-reverse 1s forwards ease-out;
+                -webkit-animation: bottomLine-reverse 1s forwards ease-out;
+            }
+
+            &.animate-reverse .middle {
+                animation: middleLine-reverse 1s forwards ease-out;
+                -webkit-animation: middleLine-reverse 1s forwards ease-out;
+            }
+        }
+    }
+    // @media screen and (min-width: $bp-lg) {
+    //     >.wrapper.blurred .header{
+    //         .js-replace__item.js-replace__item--active{
+    //             display: flex!important;
+    //         }
+    //         .js-replace__item{
+    //             display: none!important;
+    //         }
+    //         .js-replace__item .js-replace__content{
+    //             transform: unset!important;
+    //         }
+    //         .js-replace__item--active{
+    //             transform: calc((100% - var(--replace-offset)) * -1)!important;
+    //         }
+            
+    //     }
+    // }
+}
+
+.fullpage-menu {
+    @extend .d-flex;
+    @extend .justify-content-center;
+    @extend .align-items-center;
+    @extend .text-decoration-none;
+
+    width: 100%;
+    height: 100%;
+    max-height: 100%;
+    position: fixed;
+    top: 0;
+    bottom: 0;
+    left: 0;
+    right: 0;
+
+    background-color: $color-orange;
+    /* Override center alignment on mobile fullpage menu */
+    text-align: left !important;
+    @extend .text-white;
+
+    opacity: 0;
+    visibility: hidden;
+    z-index: 998;
+    transition: all .5s;
+
+    &.show {
+        visibility: visible;
+        opacity: 1 !important;
+    }
+
+    .menu-wrapper, .drilldown-panel {
+        @extend .list-unstyled;
+        /* Left-align items in mobile fullpage menu */
+        display: block;
+        text-align: left;
+        /* unify fonts and padding */
+        padding-left: 25px; // match left padding with main menu on mobile
+        padding-right: 25px; // symmetric right padding  
+    }
+
+    .menu-item, .drilldown-panel .menu-item {
+        transform: none;
+        @extend .fw-300;
+        @extend .-unset;
+        @extend .py-15px;
+        overflow: hidden;
+        position: relative;
+        @extend .d-flex;
+        @extend .flex-column;
+        margin: 0 !important;
+        width: 100%;
+        align-items: flex-start;
+
+        li,a{
+            text-align: left;
+            font-family: 'CooperBTLight', sans-serif;
+            font-weight: normal;
+            line-height: 1;
+            color: $white;
+            &:hover{
+                color: $white!important;
+            }
+            &:active {
+                transform: scale(0.9);
+            }
+        }
+
+        &.current {
+            li,a{
+                font-family: 'CooperBTStdMedium', sans-serif;
+                font-weight: normal;
+                color: $white!important;
+                &:hover{
+                    color: $white!important;
+                }
+                &:active {
+                    transform: scale(0.9);
+                }
+            }
+        }
+
+        &.menu-item-has-children{
+            display: block!important;
+            // flex-direction: column !important;
+            width: 100%!important;
+            // justify-content: center!important;
+            // align-items: center!important;
+            .submenu-toggle{
+                background: none;
+                border: none;
+                color: currentColor;
+                margin-left: 3px;
+                vertical-align: middle;
+                display: inline-flex;
+                align-items: center;
+                justify-content: center;
+                line-height: 1;
+                svg{
+                    fill: $white;
+                    width: auto;
+                    height: 26px;
+                    display: block;
+                    padding: 0;
+                    margin: 0;
+                }
+
+            }
+        }
+        
+        // Mobile drilldown: hide nested lists until parent is opened
+        .sub-menu{
+            display: none;
+        }
+        // When a parent li has .submenu-open, reveal its immediate sub-menu
+        &.submenu-open{
+            .sub-menu{
+                display: block;
+            }
+        }
+    }
+
+    /* Drill-down behavior: hide original list when navigating */
+    ul.menu-wrapper.is-hidden{
+        display: none !important;
+    }
+
+    .menu-back{
+        overflow: visible;
+        @extend .fw-300;
+        @extend .py-5px; /* match top-level li spacing */
+        button{
+            background: none;
+            border: none;
+            color: $white;
+            padding: 0;
+            display: inline-flex;
+            align-items: center;
+            line-height: 1;
+            left: -7px;
+            position: relative;
+        }
+    }
+}
+
+
+/* DISABLE SCROLL WHEN MENU IS OPEN */
+.disable-scroll {
+    overflow: hidden;
+}
+
+/* BURGER MENU - TOP LINE ANIMATION */
+@keyframes topLine {
+    0% {
+        transform: translateY(-6px);
+    }
+
+    50% {
+        transform: translateY(0px);
+    }
+
+    70% {
+        transform: translateY(0px);
+    }
+
+    100% {
+        transform: rotate(45deg);
+    }
+}
+
+/* BURGER MENU - BOTTOM LINE ANIMATION */
+@keyframes bottomLine {
+    0% {
+        transform: translateY(6px);
+    }
+
+    50% {
+        transform: translateY(0px);
+    }
+
+    70% {
+        transform: translateY(0px);
+    }
+
+    100% {
+        transform: rotate(-45deg);
+    }
+}
+
+/* BURGER MENU - MIDDLE LINE ANIMATION */
+@keyframes middleLine {
+    0% {
+        visibility: visible;
+    }
+
+    50% {
+        visibility: visible;
+    }
+
+    70% {
+        visibility: hidden;
+    }
+
+    100% {
+        visibility: hidden;
+    }
+}
+
+/* BURGER MENU - TOP LINE REVERSE ANIMATION */
+@keyframes topLine-reverse {
+    0% {
+        transform: rotate(45deg);
+    }
+
+    50% {
+        transform: translateY(0px);
+    }
+
+    70% {
+        transform: translateY(0px);
+    }
+
+    100% {
+        transform: translateY(-6px);
+    }
+}
+
+/* BURGER MENU - BOTTOM LINE REVERSE ANIMATION */
+@keyframes bottomLine-reverse {
+    0% {
+        transform: rotate(-45deg);
+    }
+
+    50% {
+        transform: translateY(0px);
+    }
+
+    70% {
+        transform: translateY(0px);
+    }
+
+    100% {
+        transform: translateY(6px);
+    }
+}
+
+/* BURGER MENU - MIDDLE REVERSE LINE ANIMATION */
+@keyframes middleLine-reverse {
+    0% {
+        visibility: hidden;
+    }
+
+    50% {
+        visibility: hidden;
+    }
+
+    70% {
+        visibility: visible;
+    }
+
+    100% {
+        visibility: visible;
+    }
+}
+
+/* MENU ITEM ANIMATION */
+@keyframes menuItemFadeIn {
+    0% {
+        transform: translateY(-100%);
+        opacity: 0 !important;
+    }
+
+    100% {
+        transform: translateY(0%);
+        opacity: 1;
+    }
+}
+
+
+@media (min-width: $bp-lg) {
+    // .navigation-header .wrapper.blurred {
+        // backdrop-filter: blur(10px);
+        // background-color: rgba(255, 255, 255, 0.8); /* Optional: Adjust for visibility */
+        .desktop-menu{
+            ul li a{
+                // color: $black!important;
+                color: white;
+                transition: color 100ms ease-in-out;
+                display: inline-flex;
+                align-items: center; /* ensure vertical centering */
+                line-height: 1; /* tighten baseline for better centering */
+                .theme-light &{
+                    color: $black!important;
+                }
+                .theme-dark &{
+                    color: $white!important;
+                }
+            }
+
+            /* Add chevron to items with children */
+            ul li.menu-item-has-children > a{
+                position: relative;
+                padding-right: 22px; /* space for chevron */
+            }
+            ul li.menu-item-has-children > a::after{
+                content: '';
+                position: absolute;
+                right: 0;
+                top: 50%;
+                width: 10px;
+                height: 10px;
+                border-right: 2px solid currentColor;
+                border-bottom: 2px solid currentColor;
+                transform: translateY(-65%) rotate(45deg); /* pointing down-right */
+                transition: transform .2s ease-in-out;
+            }
+            /* Rotate on hover to indicate open */
+            ul li.menu-item-has-children:hover > a::after{
+                transform: translateY(-5%) rotate(-135deg); /* pointing up-right */
+            }
+        }
+    // }
+}
+
+
+.navigation-header .wrapper {
+    transition: transform 0.3s ease-in-out, backdrop-filter 0.3s ease-in-out;
+  }
+
+  ul#desktop-nav{
+    li.menu-item.current{
+        > a.menu-item-link{
+            color: $color-orange!important;
+        }
+    }
+    /* Ensure only active submenu item is orange */
+    ul.sub-menu li.menu-item.current{
+        > a.menu-item-link{
+            color: $color-orange!important;
+        }
+    }
+    ul.sub-menu{
+        // display: none!important;
+        position: absolute;
+        padding-top: 10px;
+        display: none;
+        li{
+            margin: 0!important;
+            padding-left: 0!important;
+            padding-right: 0!important;
+            padding-top: 10px!important;
+        }
+    }
+    /* Show submenu on hover */
+    li.menu-item:hover > ul.sub-menu {
+        display: block;
+    }
+  }
+
+  #main-nav{
+    position: absolute;
+    top: 20%;
+    left: 0;
+    right: 0;
+    margin: 0 auto;
+  }
+
+  /* Ensure drilldown panel aligns with top-level nav position */
+  .fullpage-menu .drilldown-panel{
+    position: absolute;
+    top: 20%;
+    left: 0;
+    right: 0;
+    margin: 0 auto;
+  }

@@ -1,0 +1,21 @@
+.content-spotlight {
+    .perks {
+        li {
+            position: relative;
+            display: flex;
+            align-items: center;
+            margin-bottom: 15px;
+            &::before { 
+                content: "";
+                background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 29 26' fill='none'><circle cx='13' cy='13' r='12.5' stroke='white'/><path d='M8 10.7017L13.2203 16L28 1' stroke='%23FF3503' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/></svg>");
+                display: inline-block;
+                width: 29px;
+                height: 26px;
+                background-repeat: no-repeat;
+                background-position: center;
+                background-size: contain; 
+                margin-right: 6px;
+            }
+        }
+    }
+}

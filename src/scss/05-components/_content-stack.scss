@@ -1,0 +1,43 @@
+.content-stack {
+    background-color: $black;
+    &__item {
+        background-color: $black;
+    }
+
+    .container-xl {
+        &.-left-gutter-only {
+            max-width: none;
+            padding-left: 5%;
+            padding-right: 5%;
+            margin-left: 0;
+            margin-right: 0;
+            @media (min-width: $bp-lg){
+                padding-right: 0;
+            }
+            @media (min-width: $bp-xl){
+                padding-left: calc((100vw - 1140px) / 2);
+                padding-right: 0;
+            }
+            @media (min-width: 1400px){
+                padding-left: calc((100vw - 1320px) / 2);
+                padding-right: 0;
+            }
+        }
+    }
+
+    &__stack-number {
+        left: 0;
+    }
+
+    &__image-col {
+        padding-top: 20px; // Mobile padding
+        
+        @media (min-width: $bp-lg) {
+            // Align top of image with top of description paragraph
+            // Description starts at: header padding-top (20px) + header height + description padding-top (25px)
+            // Header height is approximately 40-50px for -heading-xlarge
+            // Total offset: 20px + ~45px + 25px = ~90px
+            padding-top: 90px;
+        }
+    }
+}

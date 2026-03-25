@@ -1,0 +1,34 @@
+.article-raw-html {
+    @extend .pb-md-60px;
+    @extend .pb-40px;
+    @extend .pt-20px;
+
+    @extend .d-flex;
+    @extend .flex-column;
+    @extend .align-items-center;
+
+    .columns {
+        @extend .col-10;
+    @extend .col-lg-8;
+    @extend .col-xl-6;
+    margin: 0 auto !important;
+
+    .tiktok-embed {
+        height: 740px;
+      }
+    
+      .instagram-media {
+        margin: 0 auto !important;
+        max-width: 327px !important;
+        height: 630px !important;
+        margin-bottom: 40px;
+    
+        @media (min-width: $bp-sm) {
+          max-width: 538px !important;
+          height: 827px !important;
+          margin-bottom: 60px;
+    
+        }
+      }
+    }
+}

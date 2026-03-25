@@ -1,0 +1,20 @@
+@include color(black, $black);
+@include color(white, $white);
+@include color(extraLightGrey, $extraLightGrey);
+@include color(lightGray, $lightGray);
+@include color(gray, $gray);
+@include color(midGray, $midGray);
+@include color(darkGray, $darkGray);
+@include color(orange, $color-orange);
+
+.bg-darkGray{
+  color: #FFFFFF;
+}
+
+.bg-black{
+  background: $darkGray;
+  color: $white;
+  p {
+    color: inherit;
+  }
+}

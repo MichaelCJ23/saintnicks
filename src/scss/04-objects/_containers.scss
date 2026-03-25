@@ -1,0 +1,30 @@
+.container-custom {
+    @extend .col-12;
+    @extend .col-sm-9;
+    // overflow: hidden;
+}
+
+.container-med {
+    @extend .col-10;
+    @extend .col-sm-8;
+}
+
+.container-small {
+    @extend .col-12;
+    @extend .col-sm-6;
+    @extend .px-30px;
+    @extend .px-sm-0;
+}
+
+.container-map {
+    @extend .col-12; 
+    @extend .col-md-6;
+}
+
+.container-xl {
+    padding-left: 5%;
+    padding-right: 5%;
+    @media (min-width: $bp-xl){
+        padding: 0;
+    }
+}

@@ -1,0 +1,239 @@
+.button-with-arrow {
+  @extend .d-flex;
+  @extend .align-items-center;
+  @extend .d-inline-flex;
+  border: 1px solid $color-orange;
+  border-radius: 110px;
+  min-width: 160px;
+  padding: 14px 20px;
+  margin: 0;
+  text-decoration: none;
+  transition: transform 100ms ease-in-out;
+  width: auto;
+
+  .arrow {
+    display: inline-flex;
+    align-items: center;
+    color: $black;
+    margin-right: 5px;
+    flex-shrink: 0;
+
+    &:before {
+      content: "";
+      mask-image: url('/wp-content/themes/saintnicks/images/arrow-link.svg');
+      mask-position: center right;
+      width: 40px;
+      height: 18px;
+      display: block; // Changed to block so width grows from left
+      background-color: $black;
+      transition: background-color 0.2s ease, width 0.2s ease;
+      transform-origin: left center;
+
+      .bg-black & {
+        background-color: $white;
+      }
+    }
+
+    &.-white {
+      &:before {
+        background-color: $white;
+      }
+    }
+
+    &.-left {
+      //margin-right: 0; // Remove margin to prevent gap and keep arrow inside
+      //margin-left: 0; // Ensure no left margin
+      
+      &:before {
+        transform: scaleX(-1)translateX(-100%); // Flip and move right by 100% to compensate
+        transform-origin: left center; // Same as normal arrow - grows from left
+      }
+    }
+  }
+
+  .headline {
+    @extend .m-0;
+    @extend .p-0;
+    @extend .LandourText;
+    @extend .LandourText-light;
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 1;
+    text-transform: uppercase;
+    text-decoration: none;
+    // color: $black;
+    transition: color 0.2s ease;
+    
+    // Add small margin when following a left arrow
+    .arrow.-left + & {
+      margin-left: 5px;
+    }
+
+    .bg-black & {
+      color: $white;
+    }
+  }
+
+  &:hover {
+    // transform: scale(1.05);
+
+    .arrow:before {
+      background-color: $color-orange;
+      width: 60px;
+      transform-origin: left center; // Ensure it grows from the left
+    }
+    
+    // Maintain transform for left arrow on hover
+    .arrow.-left:before {
+      transform: scaleX(-1)translateX(-100%); // Flip and move right by 100% to compensate
+      transform-origin: left center; // Grow from left even when flipped
+      width: 60px;
+      
+    }
+
+    .headline {
+      color: $color-orange;
+      .bg-black & {
+        color: $color-orange;
+      }
+    }
+  }
+
+  &:active {
+    transform: scale(1);
+  }
+}
+
+.button-with-arrow.-white {
+  color: $white !important;
+  border: 1.5px solid $color-orange !important;
+  background: transparent !important;
+
+  .arrow,
+  .arrow.-white {
+    color: $white !important;
+    &:before { background-color: $white !important; }
+  }
+  .headline {
+    color: $white !important;
+  }
+  &:hover {
+    color: $color-orange !important;
+    border-color: $color-orange !important;
+    .arrow.-white:before { background-color: $color-orange !important; }
+    .headline { color: $color-orange !important; }
+  }
+  &.-full {
+    border: 1.5px solid $white !important;
+
+    &:hover {
+      color: $white !important;
+      border-color: $white !important;
+      .arrow.-white:before { background-color: $white !important; }
+      .headline { color: $white !important; }
+    }
+  }
+}
+
+.button-with-arrow.-orange {
+  color: $orange !important;
+  border: 1px solid $color-orange !important;
+  border-color: $color-orange !important;
+  
+  &.bg-orange {
+    border: 1px solid $color-orange !important;
+  }
+
+  .arrow {
+    color: $color-orange !important;
+    &:before { background-color: $color-orange !important; }
+    &.-black {
+      color: $black !important;
+      &:before { background-color: $black !important; }
+    }
+  }
+
+  &:hover {
+    color: $color-orange !important;
+    border-color: $color-orange !important;
+    .arrow.-white:before { background-color: $color-orange !important; }
+    .headline { 
+      color: $color-orange !important;
+      .bg-black & {
+        color: $white !important;
+      }
+    }
+    .arrow.-black:before { 
+      background-color: $white !important; 
+    }
+  }
+}
+
+.button-with-arrow.-white-orange {
+  border: 1.5px solid $white !important;
+  color: $orange !important;
+
+  .arrow {
+    color: $color-orange !important;
+    &:before { background-color: $color-orange !important; }
+  }
+
+  &:hover {
+    color: $white !important;
+    .arrow:before { background-color: $white !important; }
+    .headline { color: $white !important; }
+  }
+}
+
+.button-with-arrow.-white-black {
+  border: 1.5px solid $white !important;
+  color: $black !important;
+
+  .arrow {
+    color: $black !important;
+    &:before { background-color: $black !important; }
+  }
+
+  &:hover {
+    color: $white !important;
+    .arrow:before { background-color: $white !important; }
+    .headline { color: $white !important; }
+  }
+}
+
+.button-with-arrow.-orange-bg, .form.-dark .wpcf7-form .wpcf7-submit.button-with-arrow.-orange-bg{
+  background-color: $color-orange !important;
+  color: $white !important;
+
+  .arrow {
+    color: $white !important;
+    &:before { background-color: $white !important; }
+  }
+
+  &:hover {
+    color: $color-orange !important;
+    border-color: $color-orange !important;
+    .arrow.-white:before { background-color: $white !important; }
+    .headline { color: $white !important; }
+  }
+}
+
+.PDF-download-form.-light .button-with-arrow.-white {
+  color: $black !important;
+  border: 1.5px solid $color-orange !important;
+  background: transparent !important;
+  .arrow,
+  .arrow.-white {
+    color: $color-orange !important;
+    &:before { background-color: $color-orange !important; }
+  }
+  .headline {
+    color: $black !important;
+  }
+  &:hover {
+    color: $color-orange !important;
+    border-color: $color-orange !important;
+    .arrow.-white:before { background-color: $color-orange !important; }
+    .headline { color: $color-orange !important; }
+  }
+}

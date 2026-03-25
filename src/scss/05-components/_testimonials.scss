@@ -1,0 +1,90 @@
+.testimonials-home {
+
+    .slick-testimonials {
+        @extend .text-center;
+ 
+        .wrapper {
+            margin: 0 auto;
+            @extend .pb-35px;
+            @extend .text-center;
+
+            .heading {
+                @extend .pb-30px;
+            }
+        } 
+
+        .slick-dots {
+            @extend .m-0;
+            li button {
+                width: 30px;
+            }
+
+            @media (min-width: $bp-md) {
+                li button {
+                    width: 40px;
+                } 
+            }
+        }
+    }
+    &.-text-only {
+        @extend .py-80px;
+    }
+    &.-with-images {
+        @extend .bg-lightGray;
+        .wrapper {
+            width: 80% !important;
+            @media (min-width: $bp-sm){
+                width: 70% !important;
+            }
+            @media (min-width: $bp-md){
+                width: 50% !important;
+            }
+            .heading {
+                @extend .pb-30px;
+            }
+        }
+    }
+    &.-personal {
+        // .slick-testimonials {
+        //     text-align: left!important;
+        .wrapper {
+            > p {
+                margin-bottom: 40px!important;
+            }
+            .testimony-wrapper {
+                text-align: left!important;
+                display: flex;
+                justify-content: center;
+                div {
+                    border-right: 4px solid;
+                    border-color: $color-orange;
+                    padding-right: 25px;
+                }
+                img {
+                    margin-left: 40px;
+                    align-self: center;
+                    width: 50px;
+                }
+            }
+        }
+        //}
+    }
+    .heading{
+        font-size: 14px;
+        line-height: 1; 
+    }
+    .quote{
+        > p {
+            font-size: rem(24px);
+            line-height: 1.2;
+            @media (min-width: $bp-md) {
+                font-size: rem(38px);
+                line-height: 1.1;
+            }
+            &:first-child::before,
+            &:last-child::after {
+            content: '"';
+            }
+        }
+    }
+}

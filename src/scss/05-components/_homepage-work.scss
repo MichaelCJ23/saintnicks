@@ -1,0 +1,123 @@
+.homepage-work {
+  overflow: hidden;
+  &__slider-wrapper {
+    margin-top: 30px;
+  }
+
+  &__slider {
+    overflow: visible;
+
+    .slick-list {
+      overflow: visible !important;
+    }
+
+    .slick-slide {
+      opacity: 0.35;
+      transition: opacity 0.3s ease;
+    }
+
+    .slick-center,
+    .slick-current {
+      opacity: 1;
+    }
+  }
+
+  &__slide {
+    padding: 0 1%;
+  }
+
+  &__media {
+    position: relative;
+    overflow: hidden;
+    background: #111;
+    width: 100%;
+    min-height: 260px;
+    aspect-ratio: 16 / 9;
+
+    .background {
+      background-repeat: no-repeat;
+      background-size: cover;
+      background-position: center center;
+      position: absolute;
+      inset: 0;
+    }
+
+    .video {
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      min-width: 101%;
+      min-height: 101%;
+      width: auto;
+      height: auto;
+      transform: translate(-50%, -50%);
+    }
+
+    video {
+      object-fit: cover;
+    }
+  }
+
+  &__header {
+    padding-left: calc(6%);
+    padding-right: calc(6%);
+
+    // @media (min-width: $bp-md){
+    //   padding-left: calc(5% + 12px);
+    //   padding-right: calc(10% + 12px);
+    // }
+  }
+
+  &__footer {
+    padding-left: calc(6%);
+    padding-right: calc(6%);
+
+    // @media (min-width: $bp-md){
+    //   padding-left: calc(10% + 12px);
+    //   padding-right: calc(10% + 12px);
+    // }
+  }
+
+  &__meta {
+    max-width: none;
+
+    @media (min-width: $bp-md){
+      max-width: 70%;
+    }
+  }
+
+  &__client {
+    color: $color-orange!important;
+  }
+
+  &__arrows {
+    gap: 12px;
+    img {
+      padding: 4px;
+    }
+  }
+
+  &__arrow {
+    width: 44px;
+    height: 44px;
+    border: 1px solid $color-orange;
+    border-radius: 50%;
+    background: transparent;
+    color: $white;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0;
+    transition: opacity 0.2s ease;
+
+    svg {
+      width: 18px;
+      height: 18px;
+    }
+
+    &:disabled {
+      opacity: 0.4;
+      cursor: default;
+    }
+  }
+}

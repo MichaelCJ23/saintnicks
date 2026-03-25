@@ -1,0 +1,23 @@
+.wpcf7-form {
+
+    &.submitting {
+        .wpcf7-spinner {
+            display: flex;
+        }
+    }
+
+    .wpcf7-spinner {
+        display: none;
+        margin: 0;
+    }
+}
+
+#wpcf7-f925-o1{
+    .wpcf7-form.sent .wpcf7-response-output{
+        @extend .d-none;
+    }
+}
+
+.wpcf7 .wpcf7-submit:disabled {
+    color: inherit;
+}

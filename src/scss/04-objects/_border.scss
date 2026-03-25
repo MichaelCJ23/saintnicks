@@ -1,0 +1,59 @@
+.border-black {
+  border-color: $black !important;
+}
+
+.border-orange {
+  border-color: $color-orange !important;
+}
+
+.border-md-0 {
+  @media (min-width: $bp-md) {
+    border: 0 !important;
+  }
+}
+
+.border-lg-0 {
+  @media (min-width: $bp-lg) {
+    border: 0 !important;
+  }
+}
+
+.border-lg-left {
+  @media (min-width: $bp-lg) {
+    border-left: 1px solid #dee2e6 !important;
+  }
+}
+
+.border-right-md{
+  @media (min-width: $bp-md) {
+    border-right: 1px solid #dee2e6!important;
+  }
+}
+
+.border-bottom--white {
+  border-bottom: solid 1px #fff;
+}
+
+.border-bottom-md-0 { 
+  @media (min-width: $bp-md) {
+    border-bottom: none !important;
+  }
+}
+
+.circle {
+  border-radius: 50%;
+}
+
+.border-top {
+  border-top: 1px solid;
+
+  &.-grey {
+    border-color: $midGray!important;
+  }
+}
+
+.border-bottom {
+  &.-orange {
+    border-color: $color-orange!important;
+  }
+}

@@ -1,0 +1,183 @@
+.services-description {
+  min-height: 100vh;
+  .service-description {
+    &.bg-black {
+      .title {
+        @extend .text-white;
+      }
+      .description {
+        @extend .text-white;
+      }
+      .service {
+        @extend .text-white;
+      }
+      ul {
+        width: 100%;
+        flex: 0 0 auto;
+        background: none;
+        @extend .text;
+        @media (min-width: $bp-sm) {
+          width: 45%;
+        }
+        li.service {
+          @extend .fw-400;
+          border: none;
+          border-bottom: 1px solid $white;
+          padding-bottom: 8px;
+          padding-top: 8px;
+          padding-left: 0;
+          padding-right: 0;
+          background: none;
+          border-radius: unset;
+
+        }
+      }
+    }
+    &.bg-white {
+      .title {
+        @extend .text-black;
+      }
+      .description {
+        @extend .text-black;
+      }
+      .service {
+        @extend .text-black;
+      }
+      ul {
+        @extend .text;
+        @extend .fw-400;
+        width: 100%;
+        flex: 0 0 auto;
+        background: none;
+        @media (min-width: $bp-sm) {
+          width: 45%;
+        }
+        li.service {
+          border: none;
+          border-bottom: 1px solid $black;
+          padding-bottom: 8px;
+          padding-top: 8px;
+          padding-left: 0;
+          padding-right: 0;
+          background: none;
+          border-radius: unset;
+        }
+      }
+    }
+  }
+  .background-wrapper {
+    min-height: 100vh;
+    position: relative;
+    @media (min-width: $bp-lg) {
+      min-height: auto;
+    }
+  }
+  .background-img {
+    width: 100%;
+    height: 100%;
+    position: relative;
+    clip-path: inset(0); /* Hide the element's overflow */
+    img {
+      position: fixed;
+      top: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      @media (min-width: $bp-lg) {
+        width: 50%;
+      }
+    }
+    .service-heading {
+      z-index: 2;
+      position: fixed;
+      font-size: 30vw;
+      line-height: 1;
+      text-decoration: underline;
+      color: #fff;
+      @extend .p-0px;
+      @media (min-width: $bp-lg) {
+        min-height: auto;
+      }
+      &.-brand,
+      &.-business,
+      &.-content-social,
+      &.-digital {
+        font-size: 30vw;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+        margin-top: -30px !important;
+        @media (min-width: $bp-lg) {
+          font-size: 15vw;
+          left: 55%;
+          transform: translateY(-50%);
+        }
+      }
+      &.-campaigns-comms {
+        font-size: 22vw;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+        @media (min-width: $bp-lg) {
+          font-size: 11vw;
+          left: 54%;
+          transform: translateY(-50%);
+        }
+      }
+    }
+  }
+
+  .service-icon {
+    width: 150px;
+  }
+}
+
+.static {
+    .background-img {
+        position: relative;
+        img {
+          position: absolute;
+          @media (min-width: $bp-lg) {
+            width: 100%;
+          }
+        }
+        .service-heading {
+            position: absolute;
+            top: 10%;
+            // left: 10% !important;
+            &.-brand,
+            &.-business,
+            &.-content-social,
+            &.-digital {
+                left: 10%;
+            }
+            &.-campaigns-comms {
+                left: 8%;
+            }
+          }
+    }
+}
+
+.fix {
+    .background-img {
+        position: relative;
+        img {
+          position: fixed;
+        }
+        .service-heading {
+            position: fixed;
+            @media (min-width: $bp-lg) {
+              min-height: auto;
+            }
+            &.-brand,
+            &.-business,
+            &.-content-social,
+            &.-digital {
+              left: 55%;
+            }
+            &.-campaigns-comms {
+                left: 54%;
+            }
+          }
+    }
+}

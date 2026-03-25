@@ -1,0 +1,117 @@
+// PADDINGS CREATED USING MIXIN p($length)
+// e.g. @include p(5px);
+// creates the following classes;
+// .py-5px, .px-5px, .pt-5px, .pr-5px, pb-5px, pl-5px
+@include p(0px);
+@include p(2px);
+@include p(5px);
+@include p(10px);
+@include p(15px);
+@include p(20px);
+@include p(25px);
+@include p(30px);
+@include p(35px);
+@include p(40px);
+@include p(45px);
+@include p(50px);
+@include p(55px);
+@include p(60px);
+@include p(65px);
+@include p(70px);
+@include p(75px);
+@include p(80px);
+@include p(85px);
+@include p(90px);
+@include p(95px);
+@include p(100px);
+@include p(120px);
+@include p(150px);
+@include p(200px);
+@include p(250px);
+
+@include p-sm(0px);
+@include p-sm(5px);
+@include p-sm(10px);
+@include p-sm(15px);
+@include p-sm(20px);
+@include p-sm(25px);
+@include p-sm(30px);
+@include p-sm(35px);
+@include p-sm(40px);
+@include p-sm(45px);
+@include p-sm(50px);
+@include p-sm(55px);
+@include p-sm(60px);
+@include p-sm(65px);
+@include p-sm(70px);
+@include p-sm(75px);
+@include p-sm(80px);
+@include p-sm(85px);
+@include p-sm(90px);
+@include p-sm(95px);
+@include p-sm(100px);
+@include p-sm(120px);
+@include p-sm(150px);
+
+@include p-md(0px);
+@include p-md(5px);
+@include p-md(10px);
+@include p-md(15px);
+@include p-md(20px);
+@include p-md(25px);
+@include p-md(30px);
+@include p-md(35px);
+@include p-md(40px);
+@include p-md(45px);
+@include p-md(50px);
+@include p-md(55px);
+@include p-md(60px);
+@include p-md(65px);
+@include p-md(70px);
+@include p-md(75px);
+@include p-md(80px);
+@include p-md(85px);
+@include p-md(90px);
+@include p-md(95px);
+@include p-md(100px);
+@include p-md(120px);
+@include p-md(150px);
+@include p-md(250px);
+
+@include p-lg(0px);
+@include p-lg(5px);
+@include p-lg(10px);
+@include p-lg(15px);
+@include p-lg(20px);
+@include p-lg(25px);
+@include p-lg(30px);
+@include p-lg(35px);
+@include p-lg(40px);
+@include p-lg(45px);
+@include p-lg(50px);
+@include p-lg(55px);
+@include p-lg(60px);
+@include p-lg(65px);
+@include p-lg(70px);
+@include p-lg(75px);
+@include p-lg(80px);
+@include p-lg(85px);
+@include p-lg(90px);
+@include p-lg(95px);
+@include p-lg(100px);
+@include p-lg(120px);
+@include p-lg(150px);
+@include p-lg(200px);
+@include p-lg(250px);
+
+@include p-xl(30px);
+@include p-xl(100px);
+@include p-xl(120px);
+@include p-xl(170px);
+@include p-xl(250px);
+
+.pb-last-0 {
+  &:last-child {
+    padding-bottom: 0 !important;
+  }
+}

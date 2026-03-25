@@ -1,0 +1,119 @@
+/* use for MP4 & WEBM BG video embed */
+.project-hero {
+    @extend .justify-content-start;
+    @extend .align-items-start;
+    position: relative;
+    @extend .text-white;
+
+    @extend .d-flex;
+    @extend .flex-column;
+
+    @extend .vh-100;
+
+    .video-wrapper {
+        @extend .d-flex;
+        @extend .justify-content-start;
+        @extend .align-items-center;
+        @extend .page-gutter;
+        position: relative;
+        height: 100vh;
+        min-height: 25rem;
+        width: 100%;
+        overflow: hidden;
+
+        &>.video {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            min-width: 101%;
+            min-height: 101%;
+            width: auto;
+            height: auto;
+            z-index: -1;
+            transform: translateX(-50%) translateY(-50%);
+
+
+            &.video-mob {
+                @extend .d-flex;
+                @extend .d-md-none;
+                // min-height: 125vw; /* 100 * 9 / 16 */
+                // width: 80vh; /* 100 * 16 / 9 */
+            }
+        }
+
+        .background {
+            @extend .img-fluid;
+            background-repeat: no-repeat;
+            background-size: cover;
+            background-position: center center;
+
+            position: absolute;
+            inset: 0;
+            z-index: -2;
+        }
+
+
+        .hero-text {
+            .-heading-xxlarge {
+                @extend .text-white;
+                @extend .fw-bolder;
+                @extend .-unset;
+                @extend .pb-0px;
+                font-size: 38px;
+
+                @media (min-width: $bp-md) {
+                    font-size: 48px;
+                }
+
+                &.description {
+                    @extend .fw-light;
+                }
+            }
+        }
+
+        .heading {
+            color: inherit;
+        }
+
+        .projectfocus {
+            // @extend .d-flex;
+            margin: 0 auto;
+            position: absolute;
+            bottom: 100px;
+            left: 50px;
+            @extend .pr-40px;
+
+            @media (min-width: $bp-sm) {
+                bottom: 70px;
+                left: 150px;
+            }
+
+            // @media (min-width: $bp-md) {
+            //     bottom: 100px;
+            //     left: 150px;
+            // }
+
+            .-heading-small {
+                @extend .pb-15px;
+            }
+
+            .focusitems {
+                @extend .-heading-small;
+                @extend .d-inline;
+
+                a {
+                    @extend .text-decoration-none;
+
+                    &:not(:last-child)::after {
+                        content: '/';
+                        padding: 0 5px;
+                    }
+
+                    &:hover::after {
+                        color: $white;
+                    }
+                }
+            }
+        }
+    }
+}

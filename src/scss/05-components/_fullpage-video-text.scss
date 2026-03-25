@@ -1,0 +1,102 @@
+.hero-text {
+    @extend .col-12;
+    @extend .col-md-6;
+    width: max-content;
+
+    &.-project {
+        text-align: left !important;
+        text-transform: none !important;
+        max-width: 800px;
+        width: 100%;
+    }
+
+    &.-services {
+        text-align: left !important;
+        text-transform: none !important;
+        @extend .col-12;
+        @extend .col-md-8;
+        @extend .col-lg-6;
+        @extend .col-xl-5;
+        width: 100%;
+        // @media (min-width: $bp-md){
+        //     width: 75%;
+        // }
+    }
+
+    &.-newsletter {
+        p {
+            @extend .pb-0px;
+        }
+    }
+
+    .-heading-small {
+        @extend .pb-30px;
+    }
+
+    .-heading-xxlarge {
+        @extend .text-white;
+        @extend .pb-30px;
+    }
+
+    .-link-large {
+        @extend .d-block;
+        @extend .-unset;
+        @extend .text-lowercase;
+        @extend .fw-300;
+    }
+
+    &.-careers {
+        @extend .col-9;
+        text-align: left !important;
+        color: $darkGray !important;
+
+        .careers-heading {
+            width: 100%;
+            font-size: 60px;
+            display: block;
+            text-align: left;
+            line-height: .9;
+            text-decoration: underline !important;
+            font-family: $headingFont;
+            color: $darkGray;
+            min-font-size: 20px;
+        }
+
+        .careers-description {
+            color: inherit;
+            text-transform: none !important;
+        }
+    }
+}
+
+.hero-text.-careers {
+  max-width: 90vw;
+  margin-left: 0;
+  margin-right: 0;
+  text-align: left;
+
+  .textFit {
+    width: 100%;
+    font-size: 60px;
+    display: block;
+    text-align: left;
+    white-space: nowrap;
+    overflow: hidden;
+    line-height: .9;
+    text-decoration: underline !important;
+    color: $black !important;
+  }
+
+  .textFitted {
+    text-decoration: underline !important;
+  }
+}
+
+.textFitted, .article-more-insights .heading .textFitted {
+  font-weight: inherit !important;
+  color: inherit !important;
+}
+
+// .textFitted, .article-more-insights .heading {
+//   font-weight: 400 !important;
+// }

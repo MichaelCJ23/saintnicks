@@ -1,0 +1,107 @@
+.site-footer {
+
+    &__heading {
+        color: $color-orange;
+    }
+
+    &__nav-label {
+        text-transform: uppercase;
+    }
+
+    &__nav-columns {
+        border-bottom: 1px solid $white;
+
+        @media (min-width: $bp-md) {
+            border-bottom: none;
+        }
+    }
+
+    &__nav-list {
+        position: relative;
+
+        &::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 1px;
+            background-color: $white;
+            pointer-events: none;
+        }
+
+        &::before {
+            @media (min-width: $bp-md) {
+                content: none;
+            }
+        }
+
+        @media (max-width: calc(#{$bp-md} - 1px)) {
+            &:nth-child(n+3):nth-child(odd) {
+                position: relative;
+
+                &::before {
+                    content: '';
+                    position: absolute;
+                    top: 0;
+                    left: 0;
+                    width: 200%;
+                    height: 1px;
+                    background-color: $white;
+                    pointer-events: none;
+                }
+            }
+        }
+    }
+
+    &__nav-item {
+        margin-bottom: 0.2em;
+    }
+
+    &__nav-link {
+        margin-bottom: 0.2em;
+    }
+
+    #menu-footer {
+        .site-footer__bottom-item::after {
+            content: '/';
+            padding: 0 8px;
+            color: $color-orange;
+        }
+
+        .menu-item:last-child {
+            .site-footer__bottom-item::after {
+                content: '';
+            }
+        }
+    }
+ 
+    &__bottom-item {
+        // &::after {
+        //     content: '/';
+        //     padding: 0 8px;
+        //     color: $color-orange;
+        // }
+
+        // &:last-of-type::after {
+        //     content: '';
+        // }
+
+        &:not(span) {
+            transition: color 200ms ease;
+
+            &:hover {
+                color: $color-orange !important;
+            }
+        }
+    }
+}
+
+.bcorp-logo {
+    width: 50px;
+    height: auto;
+
+    @media (min-width: $bp-md) {
+        width: 60px;
+    }
+}

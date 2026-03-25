@@ -1,0 +1,79 @@
+/* use for MP4 & WEBM BG video embed */
+.fullpage-image {
+    @extend .d-flex;
+    @extend .flex-column;
+    @extend .justify-content-center;
+    @extend .align-items-center;
+
+    @extend .vh-100;
+    position: relative;
+    // overflow: hidden;
+
+    .image-wrapper {
+        @extend .d-flex;
+        @extend .justify-content-center;
+        @extend .align-items-center;
+        // @extend .p-50px;
+        position: relative;
+        height: 100vh;
+        // min-height: 25rem;
+        width: 100%;
+        overflow: hidden;
+
+        &>img {
+            position: absolute;
+            width: 100%;
+            object-fit: cover;
+            height: 100%;
+        }
+
+        .wpcf7 {
+            @extend .pt-30px;
+        }
+        .wpcf7-form {
+            display: flex;
+            align-items: flex-start;
+            justify-content: center;
+            .label-wrapper {
+                margin-right: 8px;
+                // display: flex;
+                // > span {
+                //     display: flex;
+                // }
+            }
+            .wpcf7-not-valid-tip {
+                // position: absolute;
+            }
+            .wpcf7-response-output {
+                display: none;
+            }
+            input {
+                border: none;
+                @extend .heading;
+                @extend .-heading-small;
+                line-height: normal;
+                &[type="email"]{
+                    padding: 15px;
+                }
+                &[type="submit"]{
+                    background-color: $color-orange;
+                    color: $black;
+                    padding: 15px 20px;
+                    @media (min-width: $bp-sm){
+                        padding: 15px 30px;
+                    }
+                }
+            }
+        }
+    }
+    /* use for MP4 & WEBM BG video embed */
+    .bottom-arrow.bottom-start.-large {
+          g {
+            line#Line_28 {
+              // Your styles here
+              stroke: $black!important; // Example style: changing the stroke color to red
+            }
+          }
+      }
+
+}

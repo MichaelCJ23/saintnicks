@@ -1,0 +1,75 @@
+.client-showcase {
+    @extend .fullpage-center-align;
+    @extend .py-30px;
+    @extend .py-sm-50px;
+    min-height: unset!important;
+
+    .header {
+        @extend .text-center;
+        @extend .pb-40px;
+        @extend .pb-md-40px;
+        @extend .pt-md-0px;
+    }
+
+    main {
+        @extend .d-flex;
+        @extend .flex-wrap;
+        @extend .justify-content-center;
+        position: relative;
+        outline: 3px solid $extraLightGrey;
+        outline-offset: -2px;
+
+        // .border-override {
+        //     position: absolute;
+        //     top: 0;
+        //     bottom: -1px;
+        //     left: 0;
+        //     right: 0;
+        // }
+
+    }
+
+    .three-col-split {
+        @extend .w-100;
+        @extend .d-none;
+        @extend .d-md-block;
+        @extend .d-xl-none;
+    }
+
+    .five-col-split {
+        @extend .w-100;
+        @extend .d-none;
+        @extend .d-xl-block;
+    }
+
+    .brand {
+        @extend .d-flex;
+        @extend .col-md-4;
+        @extend .col-6;
+        border-left: solid 1px $gray;
+        border-bottom: solid 1px $gray;
+
+        @extend .justify-content-center;
+        padding: 10px;
+
+        &:nth-child(5n + 5) {
+            border-right: none;
+        }
+
+        &:last-child {
+            border-right: solid 1px $gray;
+        }
+
+        @media (min-width: $bp-lg) {
+            padding: 40px;
+        }
+
+        @media (min-width: $bp-xl) {
+            width: 16.66666667%;
+        }
+
+        &>.client-logo {
+            @extend .img-fluid;
+        }
+    }
+}

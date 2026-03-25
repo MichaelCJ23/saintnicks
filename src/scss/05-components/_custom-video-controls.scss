@@ -1,0 +1,149 @@
+// Variables
+$progress-bar-bg: #ddd;            // The background color of the empty progress bar
+$progress-bar-color: $color-orange;      // Orange color for the filling progress bar
+$progress-bar-height: 8px;
+$progress-container-height: 7px;
+$transition-duration: 0.2s;
+
+:root {
+    --volume-fill: 0.2s;
+}
+ 
+// Video container styles
+.video-container {  
+    position: relative;
+
+    // Hide cursor when video is playing
+    &.cursor-hidden {
+        cursor: none; // Hide cursor
+    }
+
+    &.-inset{
+        
+    }
+
+    // Video styles
+    .video {
+        width: 100%; 
+        height: 100%;
+    }
+
+    // Custom controls
+    .customControls {
+        display: flex;
+        flex-direction: row;
+        position: absolute;
+        bottom: 0px;
+        left: 0;
+        right: 0;
+        padding: 15px 15px;
+        align-items: center;
+        justify-content: center;
+        color: white;
+        @media(min-width:$bp-md){
+            padding: 15px 20px;
+        }
+
+            .volumeSlider {
+                display: none;  // Initially hide the volume slide
+                transform: rotate(270deg);
+                // margin: ;
+                -webkit-appearance: none;  /* Remove default browser styles */
+                width: 100px;               /* Full width */
+                height: 75%;               /* Height of the slider track */
+                border-radius: 5px;        /* Rounded corners for the track */
+                background: #ddd;          /* Default unfilled track background */
+                position: relative;
+                overflow: hidden;
+                position: absolute;
+                left: 25%;
+                transform-origin: left;
+                bottom: 50%;
+
+                &::before {
+                    content: '';
+                    position: absolute;
+                    top: 0;
+                    left: 0;
+                    height: 100%;
+                    width: var(--volume-fill);                /* Will dynamically change based on value */
+                    background: $color-orange;
+                    border-radius: 5px;       /* Same rounded corners */
+                    transition: width 0.1s ease; /* Smooth transition */
+                }
+
+                &::-webkit-slider-thumb {
+                    -webkit-appearance: none;
+                    appearance: none;
+                    width: 0;
+                    height: 0;
+                }
+
+                /* Hide the thumb for Firefox */
+                &::-moz-range-thumb {
+                    width: 0;
+                    height: 0;
+                }
+
+                /* Hide the thumb for Internet Explorer */
+                &::-ms-thumb {
+                    width: 0;
+                    height: 0;
+                }
+            }
+            img {
+                display: inline-block;
+            }
+
+        .button-wrapper {
+            position: relative;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            .toggleBtn {
+                background: none;
+                border: none;
+                padding: 10px 0 0 0;
+                img {
+                    width: 20px;
+                    height: 20px;
+                    &.alternate {
+                        display: none;
+                    }
+                }
+                &.muteBtn {
+                    padding-right: 10px;
+                }
+            }
+        }
+
+        // Progress bar container
+        .progressContainer {
+            margin: 10px 20px 0;
+            position: relative;
+            width: 100%;
+            height: $progress-container-height;
+            background-color: $progress-bar-bg;
+            overflow: hidden;
+
+            // Orange progress bar
+            .progressBar {
+                height: $progress-bar-height;
+                background-color: $progress-bar-color;
+                width: 0%;  // This will dynamically change as the video plays
+                transition: width $transition-duration linear;
+
+                &:hover {
+                    cursor: pointer;
+                }
+            }
+        }
+
+        // Volume slider and other controls can follow here (button, sliders, etc.)
+
+        .timeStamp {
+            padding: 0 10px;
+        }
+    }
+}
+  

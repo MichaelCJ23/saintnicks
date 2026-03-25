@@ -1,0 +1,6 @@
+.project-full-width-image {
+    >img {
+        width: 100%;
+        @extend .img-fluid;
+    }
+}

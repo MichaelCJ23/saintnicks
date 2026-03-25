@@ -1,0 +1,17 @@
+.expandable-grid {
+    position: relative;
+    z-index: 1;
+    &__title {
+        border-bottom: 1px solid $white;
+    }
+    &__item {
+        position: relative;
+    }
+    &__item::after {
+        content: '';
+        position: absolute;
+        background-color: black;
+        inset: 0;
+        z-index: -1;
+    }
+}

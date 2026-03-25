@@ -1,0 +1,293 @@
+$html-font-size: 16px;
+
+@function stripUnit($value) {
+  @return $value / ($value * 0 + 1);
+}
+
+@function rem($value) {
+  @return (stripUnit($value) / 16) * 1rem; 
+}
+
+
+@mixin pseudo($display: block, $pos: absolute, $content: "") {
+  content: $content;
+  display: $display;
+  position: $pos;
+}
+
+@mixin responsive-ratio($x, $y, $pseudo: false) {
+  $padding: unquote(($y / $x) * 100 + "%");
+  @if $pseudo {
+    &:before {
+      @include pseudo($pos: relative);
+      width: 100%;
+      padding-top: $padding;
+    }
+  } @else {
+    padding-top: $padding;
+  }
+}
+
+@mixin input-placeholder {
+  &.placeholder {
+    @content;
+  }
+  &:-moz-placeholder {
+    @content;
+  }
+  &::-moz-placeholder {
+    @content;
+  }
+  &:-ms-input-placeholder {
+    @content;
+  }
+  &::-webkit-input-placeholder {
+    @content;
+  }
+}
+@mixin mq($width, $type: min) {
+  @if map_has_key($breakpoints, $width) {
+    $width: map_get($breakpoints, $width);
+    @if $type == max {
+      $width: $width - 1px;
+    }
+    @media only screen and (#{$type}-width: $width) {
+      @content;
+    }
+  }
+}
+
+@mixin p($length) {
+  .p-#{$length} {
+    padding-top: #{stripUnit($length) / stripUnit($html-font-size)}rem;
+    padding-right: #{stripUnit($length) / stripUnit($html-font-size)}rem;
+    padding-bottom: #{stripUnit($length) / stripUnit($html-font-size)}rem;
+    padding-left: #{stripUnit($length) / stripUnit($html-font-size)}rem;
+  }
+
+  .px-#{$length} {
+    padding-left: #{stripUnit($length) / stripUnit($html-font-size)}rem;
+    padding-right: #{stripUnit($length) / stripUnit($html-font-size)}rem;
+  }
+
+  .py-#{$length} {
+    padding-top: #{stripUnit($length) / stripUnit($html-font-size)}rem;
+    padding-bottom: #{stripUnit($length) / stripUnit($html-font-size)}rem;
+  }
+
+  .pt-#{$length} {
+    padding-top: #{stripUnit($length) / stripUnit($html-font-size)}rem;
+  }
+
+  .pr-#{$length} {
+    padding-right: #{stripUnit($length) / stripUnit($html-font-size)}rem;
+  }
+
+  .pb-#{$length} {
+    padding-bottom: #{stripUnit($length) / stripUnit($html-font-size)}rem;
+  }
+
+  .pl-#{$length} {
+    padding-left: #{stripUnit($length) / stripUnit($html-font-size)}rem;
+  }
+}
+
+@mixin p-sm($length) {
+  @media (min-width: $bp-sm) {
+    .p-sm-#{$length} {
+      padding-top: #{stripUnit($length) / stripUnit($html-font-size)}rem;
+      padding-right: #{stripUnit($length) / stripUnit($html-font-size)}rem;
+      padding-bottom: #{stripUnit($length) / stripUnit($html-font-size)}rem;
+      padding-left: #{stripUnit($length) / stripUnit($html-font-size)}rem;
+    }
+
+    .px-sm-#{$length} {
+      padding-right: #{stripUnit($length) / stripUnit($html-font-size)}rem;
+      padding-left: #{stripUnit($length) / stripUnit($html-font-size)}rem;
+    }
+
+    .py-sm-#{$length} {
+      padding-top: #{stripUnit($length) / stripUnit($html-font-size)}rem;
+      padding-bottom: #{stripUnit($length) / stripUnit($html-font-size)}rem;
+    }
+
+    .pt-sm-#{$length} {
+      padding-top: #{stripUnit($length) / stripUnit($html-font-size)}rem;
+    }
+
+    .pr-sm-#{$length} {
+      padding-right: #{stripUnit($length) / stripUnit($html-font-size)}rem;
+    }
+
+    .pb-sm-#{$length} {
+      padding-bottom: #{stripUnit($length) / stripUnit($html-font-size)}rem;
+    }
+
+    .pl-sm-#{$length} {
+      padding-left: #{stripUnit($length) / stripUnit($html-font-size)}rem;
+    }
+  }
+}
+
+@mixin p-md($length) {
+  @media (min-width: $bp-md) {
+    .p-md-#{$length} {
+      padding-top: #{stripUnit($length) / stripUnit($html-font-size)}rem;
+      padding-right: #{stripUnit($length) / stripUnit($html-font-size)}rem;
+      padding-bottom: #{stripUnit($length) / stripUnit($html-font-size)}rem;
+      padding-left: #{stripUnit($length) / stripUnit($html-font-size)}rem;
+    }
+
+    .px-md-#{$length} {
+      padding-right: #{stripUnit($length) / stripUnit($html-font-size)}rem;
+      padding-left: #{stripUnit($length) / stripUnit($html-font-size)}rem;
+    }
+
+    .py-md-#{$length} {
+      padding-top: #{stripUnit($length) / stripUnit($html-font-size)}rem;
+      padding-bottom: #{stripUnit($length) / stripUnit($html-font-size)}rem;
+    }
+
+    .pt-md-#{$length} {
+      padding-top: #{stripUnit($length) / stripUnit($html-font-size)}rem;
+    }
+
+    .pr-md-#{$length} {
+      padding-right: #{stripUnit($length) / stripUnit($html-font-size)}rem;
+    }
+
+    .pb-md-#{$length} {
+      padding-bottom: #{stripUnit($length) / stripUnit($html-font-size)}rem;
+    }
+
+    .pl-md-#{$length} {
+      padding-left: #{stripUnit($length) / stripUnit($html-font-size)}rem;
+    }
+  }
+}
+
+@mixin p-lg($length) {
+  @media (min-width: $bp-lg) {
+    .p-lg-#{$length} {
+      padding-top: #{stripUnit($length) / stripUnit($html-font-size)}rem;
+      padding-right: #{stripUnit($length) / stripUnit($html-font-size)}rem;
+      padding-bottom: #{stripUnit($length) / stripUnit($html-font-size)}rem;
+      padding-left: #{stripUnit($length) / stripUnit($html-font-size)}rem;
+    }
+
+    .px-lg-#{$length} {
+      padding-right: #{stripUnit($length) / stripUnit($html-font-size)}rem;
+      padding-left: #{stripUnit($length) / stripUnit($html-font-size)}rem;
+    }
+
+    .py-lg-#{$length} {
+      padding-top: #{stripUnit($length) / stripUnit($html-font-size)}rem;
+      padding-bottom: #{stripUnit($length) / stripUnit($html-font-size)}rem;
+    }
+
+    .pt-lg-#{$length} {
+      padding-top: #{stripUnit($length) / stripUnit($html-font-size)}rem;
+    }
+
+    .pr-lg-#{$length} {
+      padding-right: #{stripUnit($length) / stripUnit($html-font-size)}rem;
+    }
+
+    .pb-lg-#{$length} {
+      padding-bottom: #{stripUnit($length) / stripUnit($html-font-size)}rem;
+    }
+
+    .pl-lg-#{$length} {
+      padding-left: #{stripUnit($length) / stripUnit($html-font-size)}rem;
+    }
+  }
+}
+
+@mixin p-xl($length) {
+  @media (min-width: $bp-xl) {
+    .p-xl-#{$length} {
+      padding-top: #{stripUnit($length) / stripUnit($html-font-size)}rem;
+      padding-right: #{stripUnit($length) / stripUnit($html-font-size)}rem;
+      padding-bottom: #{stripUnit($length) / stripUnit($html-font-size)}rem;
+      padding-left: #{stripUnit($length) / stripUnit($html-font-size)}rem;
+    }
+
+    .px-xl-#{$length} {
+      padding-right: #{stripUnit($length) / stripUnit($html-font-size)}rem;
+      padding-left: #{stripUnit($length) / stripUnit($html-font-size)}rem;
+    }
+
+    .py-xl-#{$length} {
+      padding-top: #{stripUnit($length) / stripUnit($html-font-size)}rem;
+      padding-bottom: #{stripUnit($length) / stripUnit($html-font-size)}rem;
+    }
+
+    .pt-xl-#{$length} {
+      padding-top: #{stripUnit($length) / stripUnit($html-font-size)}rem;
+    }
+
+    .pr-xl-#{$length} {
+      padding-right: #{stripUnit($length) / stripUnit($html-font-size)}rem;
+    }
+
+    .pb-xl-#{$length} {
+      padding-bottom: #{stripUnit($length) / stripUnit($html-font-size)}rem;
+    }
+
+    .pl-xl-#{$length} {
+      padding-left: #{stripUnit($length) / stripUnit($html-font-size)}rem;
+    }
+  }
+}
+
+@mixin p-xxl($length) {
+  @media (min-width: $bp-xxl) {
+    .p-xxl-#{$length} {
+      padding-top: #{stripUnit($length) / stripUnit($html-font-size)}rem;
+      padding-right: #{stripUnit($length) / stripUnit($html-font-size)}rem;
+      padding-bottom: #{stripUnit($length) / stripUnit($html-font-size)}rem;
+      padding-left: #{stripUnit($length) / stripUnit($html-font-size)}rem;
+    }
+
+    .px-xxl-#{$length} {
+      padding-right: #{stripUnit($length) / stripUnit($html-font-size)}rem;
+      padding-left: #{stripUnit($length) / stripUnit($html-font-size)}rem;
+    }
+
+    .py-xxl-#{$length} {
+      padding-top: #{stripUnit($length) / stripUnit($html-font-size)}rem;
+      padding-bottom: #{stripUnit($length) / stripUnit($html-font-size)}rem;
+    }
+
+    .pt-xxl-#{$length} {
+      padding-top: #{stripUnit($length) / stripUnit($html-font-size)}rem;
+    }
+
+    .pr-xxl-#{$length} {
+      padding-right: #{stripUnit($length) / stripUnit($html-font-size)}rem;
+    }
+
+    .pb-xxl-#{$length} {
+      padding-bottom: #{stripUnit($length) / stripUnit($html-font-size)}rem;
+    }
+
+    .pl-xxl-#{$length} {
+      padding-left: #{stripUnit($length) / stripUnit($html-font-size)}rem;
+    }
+  }
+}
+
+@mixin color($name, $color) {
+  .text-#{$name},
+  .text-#{$name} p,
+  .text-#{$name} .para--intro,
+  .text-color.text-#{$name} {
+    color: $color;
+  }
+  .bg-#{$name} {
+    background-color: $color;
+  }
+  .color-#{$name}{
+    color: $color;
+  }
+}

@@ -1,0 +1,42 @@
+.service-accordion {
+    .accordion-button::after {
+        display: none;
+    }
+
+    .service-accordion__icon {
+        position: relative;
+        width: 24px;
+        height: 24px;
+        flex: 0 0 24px;
+    }
+
+    .service-accordion__icon::before,
+    .service-accordion__icon::after {
+        content: '';
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        width: 20px;
+        height: 2px;
+        background-color: $color-orange;
+        transform-origin: center;
+        transition: transform 0.2s ease;
+    }
+
+    .service-accordion__icon::before {
+        transform: translate(-50%, -50%) rotate(0deg);
+    }
+
+    .service-accordion__icon::after {
+        transform: translate(-50%, -50%) rotate(90deg);
+    }
+
+    .accordion-button:not(.collapsed) .service-accordion__icon {
+        transform: rotate(-45deg);
+    }
+
+    .accordion-button:not(.collapsed) .service-accordion__icon::before,
+    .accordion-button:not(.collapsed) .service-accordion__icon::after {
+        transform: translate(-50%, -50%) rotate(45deg);
+    }
+}

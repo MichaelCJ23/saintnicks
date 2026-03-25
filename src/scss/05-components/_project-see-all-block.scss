@@ -1,0 +1,15 @@
+.project-see-all-block {
+  
+  a {
+    @extend .text-decoration-none;
+  }
+
+  display: flex;
+  @extend .flex-wrap;
+  @extend .align-items-center;
+  @extend .px-md-50px;
+  @extend .px-25px;
+  @extend .py-40px;
+  @extend .text-decoration-none;
+  transition: .2s all ease-in-out;
+}

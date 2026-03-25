@@ -1,0 +1,69 @@
+.PDF-download-form {
+    // @extend .vh-100;
+    background-color: #F7F7F7;
+    // // @extend .d-flex;
+    // // @extend .flex-wrap;
+    // @extend .align-items-start;
+    // @extend .justify-content-center;
+    @extend .py-80px;
+    &.-dark {
+        background-color: $darkGray;
+        @extend .text-white;
+    }
+    .wrapper {
+        @extend .col-10;
+        @extend .col-md-8;
+        @extend .col-xl-6;
+        @extend .d-flex;
+        @extend .flex-wrap;
+        @extend .flex-column-reverse;
+        @extend .flex-lg-row;
+        @extend .align-items-center;
+        @extend .justify-content-center;
+        margin: 0 auto;
+        .form {
+            // @extend .col-lg-4;
+            // @extend .col-10;
+            @extend .pt-40px;
+            @extend .pt-sm-0px;
+            @extend .col;
+            @extend .pr-md-40px;
+           
+        }
+        .image {
+            // @extend .col-lg-4;
+            // @extend .col-12;
+            @extend .px-0;
+            // @extend .px-50px;
+            // @extend .pb-0px;
+            img {
+                @extend .img-fluid;
+                margin: 0 auto;
+                @extend .d-block;
+                @extend .w-100;
+                max-width: 100%;
+                @media screen and (min-width: $bp-sm){
+                    max-width: 280px;
+                }
+            }
+        }
+        
+    }
+    .download{
+        @extend .w-100;
+        // @extend .d-flex;
+        @extend .flex-wrap;
+        @extend .justify-content-center;
+        @extend .flex-column;
+        .padding{
+            @extend .col-lg-8;
+            @extend .col-12;
+        }
+    }
+    .description {
+        @extend .pb-30px;
+        @extend .px-50px;
+        @extend .px-0px;
+        @extend .text-center;
+    }
+}

@@ -1,0 +1,13 @@
+.article-full-width-image {
+    img {
+        margin: 0 auto;
+    }
+
+    .-small {
+        width: 60% !important;
+    }
+
+    .-large {
+        @extend .w-100;
+    }
+}

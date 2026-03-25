@@ -1,0 +1,69 @@
+.hover-descriptions {
+    @extend .fullpage-center-align;
+    @extend .-bg-dark-grey;
+
+    .-heading-small {
+        @extend .text-white;
+        @extend .pb-30px;
+    }
+
+    .hoverresult {
+        color: $color-orange;
+        height: 150px;
+
+        @media (min-width: $bp-md) {
+            height: 200px;
+        }
+    }
+
+    .hoverlist {
+        @extend .list-unstyled;
+        @extend .list-inline;
+        @extend .d-flex;
+        @extend .flex-wrap;
+        @extend .justify-content-start;
+        padding: 0;
+        list-style: none;
+        text-decoration: none;
+        transition: .2s ease-in-out;
+    }
+
+    .hoveritem {
+        @extend .heading;
+        @extend .-heading-large;
+        @extend .-unset;
+        @extend .fw-300;
+        font-size: 18px;
+        cursor: pointer;
+        color: inherit;
+        padding-bottom: 10px;
+        transition: all .5s;
+        transition-delay: unset !important;
+
+        @media (min-width: $bp-md) {
+            font-size: 24px;
+        }
+
+        &:after {
+            content: '/';
+            margin: 0px 5px;
+            color: $white;
+
+            @media (min-width: $bp-md) {
+                margin: 0px 15px;
+            }
+        }
+
+        &:last-child::after {
+            content: none;
+        }
+
+        &:hover {
+            color: $color-orange;
+        }
+    }
+
+    .active {
+        color: $color-orange;
+    }
+}

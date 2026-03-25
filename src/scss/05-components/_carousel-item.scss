@@ -1,0 +1,66 @@
+.carousel-item {
+    // width: 100%;
+    position: relative;
+
+
+
+    &>.employeeName {
+        font-size: 15px;
+        @extend .pt-10px;
+        @extend .pb-0px;
+        @extend .m-0;
+        // font-weight: $fontWeightBold;
+    }
+
+    .job-role {
+        // font-size: 15px;
+        @extend .fw-400;
+        @extend .pb-5px;
+    }
+
+    &>.socialLink {
+        @extend .text-decoration-none;
+        position: relative;
+        @extend .pl-25px;
+        font-size: 12px;
+        line-height: 1;
+
+        &::before {
+            content: '';
+            width: 14px;
+            height: 14px;
+            background-color: $color-orange;
+            position: absolute;
+            top: 50%;
+            transform: translateY(-50%);
+            left: 0;
+            border-radius: 50%;
+        }
+    }
+
+    &>.client-video {
+        width: 100%    !important;
+        height: 100%;
+        // min-height: 480%   !important;
+        object-fit: initial!important;
+        
+        
+    }
+}
+
+.carousel-pics .carousel-item {
+    position: relative;
+    height: 0;
+    overflow: hidden;
+    padding-top: calc(648px / 540px * 100%);
+
+    &>.client-video {
+        width: 100%!important;
+        height: 100%;
+        // min-height: 480%   !important;
+        object-fit: initial!important;
+        position: absolute;
+        top: 0;
+        left: 0; 
+    }
+}

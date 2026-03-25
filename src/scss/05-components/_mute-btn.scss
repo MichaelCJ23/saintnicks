@@ -1,0 +1,143 @@
+.video-mute{
+    position: absolute;
+    right: 20px;
+    bottom: 35px;
+    z-index: 1;
+    cursor: pointer;
+    display: none;
+    &.-desktop {
+        @media screen and (min-width: $bp-md) {
+            display: block;
+        }
+    }
+    &.-mobile {
+        @media screen and (max-width: $bp-md) {
+            display: block;
+        }
+    }
+  }
+  
+  .video-mute svg {
+    width: 70px;
+    position: absolute;
+    bottom: -35px;
+    right: -10px;
+  }
+  
+  .video-mute .bar-c,
+  .video-mute .bar-c-mob {
+    overflow: hidden;
+    height: 40px;
+    width: 40px;
+    margin: 0 auto;
+    position: relative;
+    cursor: pointer;
+    display: none;
+    position: absolute;
+    bottom: 0;
+    right: 0;
+  }
+  
+  .mute .bar-c,
+  .mute .bar-c-mob {
+    display: block;
+    position: absolute;
+    bottom: 0;
+    right: 0;
+  }
+  
+  .bar-c,
+  .bar-c-mob {
+    overflow: hidden;
+    height: 40px;
+    width: 40px;
+    margin: 0 auto;
+    position: relative;
+    cursor: pointer;
+  }
+
+  .bar,
+  .bar1
+     {
+    height: 2px;
+    width: 4px;
+    display: inline-block;
+    background-color: #fff;
+    bottom: 0;
+    position: absolute;
+    -webkit-animation-duration: 500ms;
+    -webkit-animation-play-state: running;
+    -webkit-animation-direction: alternate;
+    -webkit-animation-timing-function: linear;
+    -webkit-animation-iteration-count: infinite;
+  }
+  .bar.noAnim,
+  .bar1.noAnim {
+    -webkit-animation: none;
+    -webkit-animation-name: none;
+  }
+  .bar#bar-1,
+  .bar1#bar-11,
+  .bar#bar-1-mob,
+  .bar1#bar-11-mob {
+    left: 0;
+    -webkit-animation-name: danceHeight1;
+    -webkit-animation-delay: 0ms;
+  }
+  .bar#bar-2,
+  .bar1#bar-21,
+  .bar#bar-2-mob,
+  .bar1#bar-21-mob {
+    left: 8px;
+    -webkit-animation-name: danceHeight2;
+    -webkit-animation-delay: 300ms;
+  }
+  .bar#bar-3,
+  .bar1#bar-31,
+  .bar#bar-3-mob,
+  .bar1#bar-31-mob {
+    left: 16px;
+    -webkit-animation-name: danceHeight3;
+    -webkit-animation-delay: 600ms;
+  }
+  .bar#bar-4,
+  .bar1#bar-41,
+  .bar#bar-4-mob,
+  .bar1#bar-41-mob  {
+    left: 24px;
+    -webkit-animation-name: danceHeight4;
+    -webkit-animation-delay: 900ms;
+  }
+  
+  @-webkit-keyframes danceHeight1 {
+    from {
+      height: 1px;
+    }
+    to {
+      height: 22px;
+    }
+  }
+  @-webkit-keyframes danceHeight2 {
+    from {
+      height: 1px;
+    }
+    to {
+      height: 15px;
+    }
+  }
+  @-webkit-keyframes danceHeight3 {
+    from {
+      height: 1px;
+    }
+    to {
+      height: 30px;
+    }
+  }
+  @-webkit-keyframes danceHeight4 {
+    from {
+      height: 1px;
+    }
+    to {
+      height: 20px;
+    }
+  }

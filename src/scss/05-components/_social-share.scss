@@ -1,0 +1,30 @@
+.social-share {
+  transform: scale(1) translateY(0) translateX(-50%);
+  position: absolute;
+  bottom: calc(100% + 15px);
+  left: 50%;
+  display: none;
+}
+
+.social-share.active {
+  display: flex;
+}
+
+.social-share:after {
+  content: "";
+  position: absolute;
+  width: 0;
+  height: 0;
+  border-color: transparent;
+  border-style: solid;
+  bottom: -10px;
+  margin-top: -10px;
+  border-width: 10px 10px 0;
+  border-top-color: #222;
+  left: 50%;
+  margin-left: -10px;
+}
+
+.social-share a {
+  padding: 15px 12px !important;
+}

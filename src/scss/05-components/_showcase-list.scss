@@ -1,0 +1,9 @@
+.showcase-list {
+    &__item {
+        margin-bottom: 40px;
+        border-bottom: 2px solid $color-orange;
+        &:last-child {
+            margin-bottom: 0px;
+        }
+    }
+}

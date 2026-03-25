@@ -1,0 +1,13 @@
+.contact-promo {
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-color: $color-orange;
+
+  .heading {
+    line-height: 1;
+  }
+}
+
+.contact-promo__content {
+  max-width: 700px;
+}

@@ -1,0 +1,20 @@
+.fullpage-center-align {
+    @extend .d-flex; 
+    min-height: 100vh;
+    @extend .py-60px;
+    @extend .py-md-80px;
+    @extend .py-lg-80px;
+    
+    @extend .flex-column;
+    @extend .align-items-center;
+    @extend .justify-content-center;
+
+    &.-fit-content {
+        min-height: fit-content;
+    }
+
+    &.-bg-dark-grey {
+        background: $darkGray;
+        color: $white;
+    }
+}

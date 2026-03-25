@@ -1,0 +1,33 @@
+.page-gutter {
+  padding-left: 5%;
+  padding-right: 5%;
+}
+
+.page-md-gutter {
+  @media (min-width: $bp-md) {
+    padding-left: 5%;
+    padding-right: 5%;
+  }
+}
+
+.page-lg-gutter {
+  @media (min-width: $bp-lg) {
+    padding-left: 5%;
+    padding-right: 5%;
+  }
+}
+
+.page-xl-gutter {
+  @media (min-width: $bp-xl) {
+    padding-left: 5%;
+    padding-right: 5%;
+  }
+}
+
+.page-gutter-left {
+  padding-left: 5%;
+}
+
+.page-gutter-right {
+  padding-right: 5%;
+}

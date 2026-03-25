@@ -1,0 +1,13 @@
+.taxonomy-hero {
+    @extend .fullpage;
+    @extend .d-flex;
+    @extend .justify-content-center;
+    @extend .align-items-center;
+    min-height: 60vh;
+
+    >.content {
+        margin: 0 auto;
+        @extend .col-9;
+        @extend .text-center;
+    }
+}

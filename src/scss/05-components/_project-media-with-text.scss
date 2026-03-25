@@ -1,0 +1,48 @@
+.project-media-with-text {
+    overflow: hidden;
+    @extend .d-flex;
+    @extend .align-items-center;
+    @extend .flex-wrap;
+    @extend .justify-content-end;
+
+    &.-reverse {
+        @extend .flex-lg-row-reverse;
+        @extend .flex-column;
+    }
+
+    .media {
+        @extend .col-12;
+        @extend .col-lg-6;
+        min-height: auto;
+
+        @media (min-width: $bp-md) {
+            // min-height: 400px;
+        }
+
+        >img,
+        video {
+            @extend .w-100;
+            @extend .img-fluid;
+            @extend .d-block;
+        }
+    }
+
+    .text-block {
+        @extend .col-12;
+        @extend .col-lg-6;
+        // @extend .px-40px; 
+        // @extend .px-50px;
+        @extend .py-md-60px;
+        @extend .py-40px;
+        // @extend .align-self-center;
+
+        >.statement {
+            @extend .pb-30px;
+        }
+    }
+
+    .-heading-small {
+        @extend .pb-20px;
+        @extend .fw-400;
+    }
+}

@@ -1,0 +1,35 @@
+.sharethis-wrapper {
+  .share-title {
+    color: $black;
+  }
+  .addtoany_list a {
+    margin: 0 13px;
+  }
+  .a2a_svg svg {
+    width: 28px;
+  }
+  .a2a_svg.a2a_s__default.a2a_s_facebook {
+    background: $gray !important;
+    height: 34px;
+    width: 34px;
+    line-height: 34px;
+    border-radius: 100%;
+    display: flex;
+  }
+  .a2a_svg.a2a_s__default.a2a_s_twitter {
+    background: $gray !important;
+    height: 34px;
+    width: 34px;
+    line-height: 34px;
+    border-radius: 100%;
+    display: flex;
+  }
+  .a2a_svg.a2a_s__default.a2a_s_linkedin {
+    background: $gray !important;
+    height: 34px;
+    width: 34px;
+    line-height: 34px;
+    border-radius: 100%;
+    display: flex;
+  }
+}

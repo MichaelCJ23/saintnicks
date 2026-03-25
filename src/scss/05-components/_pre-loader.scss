@@ -1,0 +1,12 @@
+#pre-loader {
+    @extend .py-20px;
+    background-color: $darkGray;
+    position: relative;
+    display: flex;
+    @extend .align-items-center;
+    @extend .justify-content-center;
+
+    img {
+        width: 50px;
+    }
+} 

@@ -1,0 +1,43 @@
+.carousel-team {
+    @extend .pb-40px;
+    @extend .pb-md-80px;
+}
+
+.carousel {
+ 
+    &>.slick-team-video,
+    &>.slick-team-info {
+        position: relative;
+    }
+
+    .slick-arrow {
+        position: absolute;
+        width: 30px;
+        top: 50%;
+        transform: translateY(-50%);
+        background-color: transparent;
+        z-index: 1;
+        cursor: pointer;
+        // filter: invert(58%) sepia(77%) saturate(4238%) hue-rotate(341deg) brightness(98%) contrast(109%);
+        filter: invert(44%)sepia(99%)saturate(4000%)hue-rotate(341deg)brightness(102%)contrast(101%)
+
+    }
+
+    .slick-arrow-left {
+        left: 0;
+    }
+
+    .slick-arrow-right {
+        right: 0;
+    }
+
+    /* the slides */
+    .slick-slide {
+        margin: 0 10px;
+    }
+
+    /* the parent */
+    .slick-list {
+        margin: 0 -10px;
+    }
+}

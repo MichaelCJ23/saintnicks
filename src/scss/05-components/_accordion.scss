@@ -1,0 +1,161 @@
+
+.accordion-item {
+    background-color: transparent;
+    border-radius: none;
+    border: none;
+    padding-bottom: 30px;
+    &:not(:last-child) {
+        border-bottom: 1px solid $white;
+    }
+    .accordion-button {
+        background-color: transparent;
+        // @extend .h2;
+        // font-weight: 700 !important;
+        text-transform: unset;
+        color: $white;
+        outline: none;
+        box-shadow: none;
+        &::after {
+            margin-left: 30px;
+            filter: invert(1);
+        }
+        
+        &:hover {
+            color: $white !important;
+            
+            &::after {
+                filter: invert(1) !important;
+            }
+        }
+        
+        &:not(.collapsed) {
+            color: $white !important;
+            background-color: transparent !important;
+            
+            &::after {
+                filter: invert(1) !important;
+                transform: rotate(180deg);
+            }
+        }
+        
+        &:focus {
+            color: $white !important;
+            background-color: transparent !important;
+            box-shadow: none !important;
+            
+            &::after {
+                filter: invert(1) !important;
+            }
+        }
+    }
+    .accordion-header {
+        padding-bottom: 0;
+    }
+    .accordion-body {
+        color: $white;
+        p {
+            padding-right: 30px;
+            color: $white;
+            padding-bottom: 15px;;
+        }
+        
+        strong, b {
+            color: $color-orange !important;
+        }
+    }
+
+    &.-item-list {
+        padding-bottom: 0px;
+        background: $black;
+        // overflow: hidden;
+
+        .accordion-button {
+            background-color: black;
+            text-transform: unset;
+            color: $color-orange;
+            outline: none;
+            box-shadow: none;
+            &::after {
+                background-image: url('/wp-content/themes/saintnicks/images/svg/SN-Service-Icon-Plus--orange.svg');
+                margin-left: 30px;
+            }
+            
+            &:hover {
+                color: $color-orange !important;
+                
+                &::after {
+                    filter: unset!important;
+                }
+            }
+            
+            &:not(.collapsed) {
+                color: $color-orange !important;
+                background-color: transparent !important;
+                
+                &::after {
+                    filter: invert(0) !important;
+                    transform: rotate(45deg);
+                }
+            }
+            
+            &:focus {
+                color: $white !important;
+                background-color: transparent !important;
+                box-shadow: none !important;
+                
+                &::after {
+                    filter: invert(1) !important;
+                }
+            }
+        }
+        .accordion-header {
+            border-bottom: 1px solid $color-orange;
+            padding-bottom: 10px;
+        }
+
+        .accordion-body {
+            background-color: $color-orange;
+            ul {
+                li {
+                    color: $black;
+                }
+                li:last-child {
+                    margin-bottom: 0px;
+                }
+            }
+        }  
+
+        @media (min-width: $bp-sm){
+            .accordion-body {
+                transition: 0.5s transform;
+                width: 100%;
+                z-index: -1;
+                position: absolute;
+            }
+
+            .accordion-body-wrapper {
+                .accordion-body {
+                    transform: translateY(-100%);
+                }
+            }
+
+            .accordion-body-wrapper.show {
+                .accordion-body {
+                    transform: translateY(0%);
+                }
+            }
+
+            .collapse:not(.show) {
+                display: block!important;
+            }
+        }
+    }
+}
+
+// .bg-black {
+//     background-color: $black !important;
+    
+//     h1, h2, h3, h4, h5, h6 {
+//         color: $white !important;
+//     }
+// }

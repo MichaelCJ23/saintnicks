@@ -1,0 +1,16 @@
+.project-preview-hero {
+    .content {
+        @extend .text-center;
+        
+        @extend .pt-120px;
+        @extend .pb-30px;
+
+        @extend .pt-sm-80px;
+        @extend .pt-sm-80px;
+
+        @extend .pt-xl-100px;
+        
+        @extend .container-med;
+        margin: 0 auto;
+    }
+}

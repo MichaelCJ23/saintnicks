@@ -1,0 +1,30 @@
+.three-d-model {
+    display: flex;
+    iframe {
+        height: 100vh!important;
+        width: 100%!important;
+    }
+
+    > div {
+        bottom: 10%;
+        left: 50%;
+        transform: translateX(-50%);
+
+        p {
+            @extend .pb-40px;
+        }
+    }
+
+    a {
+        display: inline-block;
+        padding: 20px 50px;
+        border: 1px solid $white;
+        border-radius: 12px;
+        @extend .heading;
+        @extend .-heading-small;
+        text-decoration: none;
+        &:hover {
+            border: 1px solid $color-orange;
+        }
+    }
+}

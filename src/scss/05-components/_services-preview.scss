@@ -1,0 +1,59 @@
+.services-preview {
+  video {
+    display: none;
+  }
+  @media (min-width: $bp-sm) {
+    video {
+      display: block;
+    }
+  }
+
+  &.even {
+    .media-overlay.-services-gradient {
+      background: rgba(0, 0, 0, 1);
+      @media (min-width: $bp-sm) {
+        background: rgba(0, 0, 0, 0.6);
+      }
+    }
+
+    .hero-text {
+      h2,
+      p {
+        color: $white;
+      }
+      a{
+          color: $white;
+          @media (min-width: $bp-sm) {
+            color: $white;
+          }
+      }
+    }
+  }
+
+  &.odd {
+    .media-overlay.-services-gradient {
+      background: rgba(255, 255, 255, 1);
+      @media (min-width: $bp-sm) {
+        background: rgba(0, 0, 0, 0.6);
+      }
+    }
+
+    .hero-text {
+      h2 {
+        color: $black !important;
+        @media (min-width: $bp-sm) {
+          color: $white !important;
+        }
+      }
+
+      h2,p,a{
+          color: $black;
+          @media (min-width: $bp-sm) {
+            color: $white;
+          }
+      }
+
+
+    }
+  }
+}

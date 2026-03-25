@@ -1,0 +1,31 @@
+.services-display {
+    .service-icon {
+        cursor: pointer;
+        flex: 0 0 auto;
+        width: 50%;
+        @media (min-width: $bp-sm){
+            flex: 0 0 auto;
+            width: 50%;
+        }
+        @media (min-width: $bp-md){
+            flex: 0 0 auto;
+            width: 33.333333%;
+        }
+        @media (min-width: $bp-xl){
+            flex: 0 0 auto;
+            width: 20%
+        }
+
+        .trigger-hover {
+            > div {
+                width: 150px;
+                text-decoration: underline;
+            }
+        }
+    }
+    a {
+        &:hover p {
+            color: $color-orange;
+        }
+    }
+} 
